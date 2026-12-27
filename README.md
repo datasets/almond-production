@@ -1,4 +1,4 @@
-America grows half the world's almonds. In 1961 it grew one in 12, and Italy led with more than four in ten. This dataset shows how many almonds each country grew, and on how much land, by year since 1961.
+America grows more almonds than the rest of the world put together. In 1961 it grew one in 12, and Italy led with more than four in ten. This dataset shows how many almonds each country grew, and on how much land, by year since 1961.
 
 ## What stands out
 

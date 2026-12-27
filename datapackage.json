@@ -1,7 +1,7 @@
 {
   "name": "almond-production",
   "title": "Almond Production by Country",
-  "description": "America grows half the world's almonds. In 1961 it grew one in 12, and Italy led with more than four in ten. Almonds harvested, land used and yield by country and year since 1961.",
+  "description": "America grows more almonds than the rest of the world put together. In 1961 it grew one in 12, and Italy led. Almonds harvested, land used and yield by country and year since 1961.",
   "keywords": [
     "almond production by country",
     "largest almond producers",
@@ -147,7 +147,7 @@
   "views": [
     {
       "name": "share",
-      "title": "America grows half the world's almonds. Italy used to lead",
+      "title": "America grows more almonds than the rest of the world put together",
       "description": "Share of the world's almond harvest, percent, 1961 to 2024. Italy fell from 43% to 2%. The United States rose from 8% to 51%.",
       "resources": [
         "countries"
