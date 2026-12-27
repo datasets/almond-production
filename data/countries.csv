@@ -1,0 +1,2615 @@
+country,iso3,year,production_tonnes,area_hectares,yield_tonnes_per_hectare,share_of_world_percent,production_status,area_status
+Afghanistan,AFG,1961,0,0,,0.00,official,official
+Afghanistan,AFG,1962,0,0,,0.00,official,official
+Afghanistan,AFG,1963,0,0,,0.00,official,official
+Afghanistan,AFG,1964,0,0,,0.00,official,official
+Afghanistan,AFG,1965,0,0,,0.00,official,official
+Afghanistan,AFG,1966,0,0,,0.00,official,official
+Afghanistan,AFG,1967,0,0,,0.00,official,official
+Afghanistan,AFG,1968,0,0,,0.00,official,official
+Afghanistan,AFG,1969,0,0,,0.00,official,official
+Afghanistan,AFG,1970,0,0,,0.00,official,official
+Afghanistan,AFG,1971,0,0,,0.00,official,official
+Afghanistan,AFG,1972,0,0,,0.00,official,official
+Afghanistan,AFG,1973,0,0,,0.00,official,official
+Afghanistan,AFG,1974,0,0,,0.00,official,official
+Afghanistan,AFG,1975,0,0,,0.00,estimate,estimate
+Afghanistan,AFG,1976,9800,5900,1.66,1.05,estimate,estimate
+Afghanistan,AFG,1977,9000,6000,1.50,1.11,estimate,estimate
+Afghanistan,AFG,1978,12000,6000,2.00,1.33,estimate,estimate
+Afghanistan,AFG,1979,10500,6000,1.75,1.26,estimate,estimate
+Afghanistan,AFG,1980,9900,5800,1.71,1.08,estimate,estimate
+Afghanistan,AFG,1981,8000,5800,1.38,0.65,estimate,estimate
+Afghanistan,AFG,1982,11000,5800,1.90,1.05,estimate,estimate
+Afghanistan,AFG,1983,9700,5700,1.70,1.15,estimate,estimate
+Afghanistan,AFG,1984,10500,5700,1.84,0.90,estimate,estimate
+Afghanistan,AFG,1985,9000,5600,1.61,0.79,estimate,estimate
+Afghanistan,AFG,1986,10000,5500,1.82,1.02,estimate,estimate
+Afghanistan,AFG,1987,9000,5500,1.64,0.72,estimate,estimate
+Afghanistan,AFG,1988,9000,5400,1.67,0.79,estimate,estimate
+Afghanistan,AFG,1989,8800,5400,1.63,0.69,estimate,estimate
+Afghanistan,AFG,1990,9500,6037,1.57,0.72,estimate,estimate
+Afghanistan,AFG,1991,9000,5500,1.64,0.70,official,official
+Afghanistan,AFG,1992,9900,5500,1.80,0.75,official,official
+Afghanistan,AFG,1993,9000,5500,1.64,0.71,official,official
+Afghanistan,AFG,1994,9000,5500,1.64,0.65,official,official
+Afghanistan,AFG,1995,9000,5500,1.64,0.86,official,official
+Afghanistan,AFG,1996,9000,5500,1.64,0.70,official,official
+Afghanistan,AFG,1997,9000,5500,1.64,0.57,official,official
+Afghanistan,AFG,1998,9000,5500,1.64,0.69,official,official
+Afghanistan,AFG,1999,11000,5500,2.00,0.66,estimate,official
+Afghanistan,AFG,2000,12000,7000,1.71,0.83,estimate,estimate
+Afghanistan,AFG,2001,15000,9000,1.67,0.97,estimate,estimate
+Afghanistan,AFG,2002,11774,5500,2.14,0.64,imputed,official
+Afghanistan,AFG,2003,14000,5700,2.46,0.79,other source,official
+Afghanistan,AFG,2004,14700,12000,1.23,0.91,other source,other source
+Afghanistan,AFG,2005,15630,11768,1.33,0.85,other source,imputed
+Afghanistan,AFG,2006,20000,12000,1.67,0.96,official,official
+Afghanistan,AFG,2007,31481,12000,2.62,1.37,official,official
+Afghanistan,AFG,2008,42000,12000,3.50,1.70,official,official
+Afghanistan,AFG,2009,43183,11029,3.92,1.79,other source,official
+Afghanistan,AFG,2010,56000,11210,5.00,2.17,official,official
+Afghanistan,AFG,2011,60611,13469,4.50,1.96,official,official
+Afghanistan,AFG,2012,62000,13490,4.60,2.13,official,official
+Afghanistan,AFG,2013,42215,14114,2.99,1.42,official,official
+Afghanistan,AFG,2014,27400,13703,2.00,0.99,official,official
+Afghanistan,AFG,2015,24246,14676,1.65,0.89,official,official
+Afghanistan,AFG,2016,32843,19481,1.69,1.15,official,official
+Afghanistan,AFG,2017,27291,19793,1.38,0.88,official,official
+Afghanistan,AFG,2018,34413,20053,1.72,1.03,official,official
+Afghanistan,AFG,2019,38205,29203,1.31,1.07,official,official
+Afghanistan,AFG,2020,39307,22134,1.78,0.94,official,official
+Afghanistan,AFG,2021,64256,36862,1.74,1.59,official,official
+Afghanistan,AFG,2022,63515,36462,1.74,1.75,official,official
+Afghanistan,AFG,2023,67000,37000,1.81,1.89,official,official
+Afghanistan,AFG,2024,69316,39794,1.74,1.75,imputed,imputed
+Algeria,DZA,1961,6000,13300,0.45,0.79,official,estimate
+Algeria,DZA,1962,6000,13300,0.45,1.37,official,estimate
+Algeria,DZA,1963,6000,13300,0.45,1.04,official,estimate
+Algeria,DZA,1964,6400,14200,0.45,1.01,official,estimate
+Algeria,DZA,1965,6200,13800,0.45,1.02,official,estimate
+Algeria,DZA,1966,5700,12700,0.45,0.94,official,estimate
+Algeria,DZA,1967,5818,12900,0.45,0.81,official,estimate
+Algeria,DZA,1968,4497,10000,0.45,0.63,official,estimate
+Algeria,DZA,1969,2466,5500,0.45,0.44,official,estimate
+Algeria,DZA,1970,3000,6700,0.45,0.44,official,estimate
+Algeria,DZA,1971,2070,4600,0.45,0.36,official,estimate
+Algeria,DZA,1972,3747,8300,0.45,0.54,official,estimate
+Algeria,DZA,1973,4142,9200,0.45,0.67,official,estimate
+Algeria,DZA,1974,4567,10150,0.45,0.53,official,estimate
+Algeria,DZA,1975,4996,11000,0.45,0.66,official,estimate
+Algeria,DZA,1976,8208,18250,0.45,0.88,official,estimate
+Algeria,DZA,1977,4666,10400,0.45,0.57,official,estimate
+Algeria,DZA,1978,3192,7100,0.45,0.35,official,estimate
+Algeria,DZA,1979,3631,8100,0.45,0.44,official,estimate
+Algeria,DZA,1980,3900,8700,0.45,0.42,official,estimate
+Algeria,DZA,1981,7930,15960,0.50,0.64,official,official
+Algeria,DZA,1982,6637,15450,0.43,0.63,official,official
+Algeria,DZA,1983,7093,18030,0.39,0.84,official,official
+Algeria,DZA,1984,7476,16490,0.45,0.64,official,official
+Algeria,DZA,1985,9951,21100,0.47,0.87,official,official
+Algeria,DZA,1986,8060,20860,0.39,0.83,official,official
+Algeria,DZA,1987,8253,21000,0.39,0.66,official,official
+Algeria,DZA,1988,9676,21370,0.45,0.85,official,official
+Algeria,DZA,1989,12438,23610,0.53,0.98,official,official
+Algeria,DZA,1990,11733,25010,0.47,0.89,official,official
+Algeria,DZA,1991,15768,24240,0.65,1.22,official,official
+Algeria,DZA,1992,17901,24970,0.72,1.36,official,official
+Algeria,DZA,1993,24685,25880,0.95,1.94,official,official
+Algeria,DZA,1994,19106,26130,0.73,1.38,official,official
+Algeria,DZA,1995,19869,24860,0.80,1.90,official,official
+Algeria,DZA,1996,33561,25190,1.33,2.60,official,official
+Algeria,DZA,1997,19396,27440,0.71,1.22,official,official
+Algeria,DZA,1998,21641,26490,0.82,1.65,official,official
+Algeria,DZA,1999,25602,26820,0.95,1.54,official,official
+Algeria,DZA,2000,26483,27150,0.98,1.82,official,official
+Algeria,DZA,2001,25199,26980,0.93,1.62,official,official
+Algeria,DZA,2002,32287,27720,1.16,1.75,official,official
+Algeria,DZA,2003,32234,30630,1.05,1.82,official,official
+Algeria,DZA,2004,37985,30453,1.25,2.36,official,official
+Algeria,DZA,2005,45379,35099,1.29,2.45,official,official
+Algeria,DZA,2006,53673,39098,1.37,2.57,official,official
+Algeria,DZA,2007,34110,40890,0.83,1.49,official,official
+Algeria,DZA,2008,39521,39787,0.99,1.60,official,official
+Algeria,DZA,2009,47393,39313,1.21,1.96,official,official
+Algeria,DZA,2010,56973,54485,1.05,2.21,official,official
+Algeria,DZA,2011,50621,52245,0.97,1.64,official,official
+Algeria,DZA,2012,66487,49975,1.33,2.28,official,official
+Algeria,DZA,2013,63545,49011,1.30,2.14,official,official
+Algeria,DZA,2014,64827,39050,1.66,2.35,official,official
+Algeria,DZA,2015,76482,40403,1.89,2.82,official,official
+Algeria,DZA,2016,66095,49983,1.32,2.30,official,official
+Algeria,DZA,2017,61934,50100,1.24,1.99,official,official
+Algeria,DZA,2018,57213,35626,1.61,1.72,official,official
+Algeria,DZA,2019,72412,35380,2.05,2.02,official,official
+Algeria,DZA,2020,60832,34542,1.76,1.46,official,official
+Algeria,DZA,2021,55448,32492,1.71,1.38,official,official
+Algeria,DZA,2022,63211,36586,1.73,1.74,imputed,imputed
+Algeria,DZA,2023,69735,38540,1.81,1.97,imputed,imputed
+Algeria,DZA,2024,68513,36926,1.86,1.73,imputed,imputed
+Argentina,ARG,1961,80,,,0.01,estimate,
+Argentina,ARG,1962,90,,,0.02,estimate,
+Argentina,ARG,1963,100,,,0.02,estimate,
+Argentina,ARG,1964,100,,,0.02,estimate,
+Argentina,ARG,1965,110,,,0.02,estimate,
+Argentina,ARG,1966,120,,,0.02,estimate,
+Argentina,ARG,1967,118,,,0.02,official,
+Argentina,ARG,1968,180,,,0.03,official,
+Argentina,ARG,1969,260,,,0.05,official,
+Argentina,ARG,1970,350,,,0.05,official,
+Argentina,ARG,1971,160,,,0.03,official,
+Argentina,ARG,1972,300,,,0.04,official,
+Argentina,ARG,1973,100,,,0.02,official,
+Argentina,ARG,1974,370,,,0.04,official,
+Argentina,ARG,1975,346,,,0.05,official,
+Argentina,ARG,1976,125,,,0.01,official,
+Argentina,ARG,1977,100,,,0.01,official,
+Argentina,ARG,1978,110,,,0.01,official,
+Argentina,ARG,1979,160,,,0.02,official,
+Argentina,ARG,1980,290,,,0.03,official,
+Argentina,ARG,1981,560,,,0.05,official,
+Argentina,ARG,1982,380,,,0.04,official,
+Argentina,ARG,1983,400,,,0.05,estimate,
+Argentina,ARG,1984,400,,,0.03,estimate,
+Argentina,ARG,1985,400,235,1.70,0.03,estimate,estimate
+Argentina,ARG,1986,400,235,1.70,0.04,estimate,estimate
+Argentina,ARG,1987,400,235,1.70,0.03,estimate,estimate
+Argentina,ARG,1988,400,235,1.70,0.04,estimate,estimate
+Argentina,ARG,1989,420,235,1.79,0.03,estimate,estimate
+Argentina,ARG,1990,451,257,1.75,0.03,estimate,estimate
+Argentina,ARG,1991,430,224,1.92,0.03,estimate,imputed
+Argentina,ARG,1992,440,229,1.92,0.03,estimate,imputed
+Argentina,ARG,1993,450,235,1.92,0.04,estimate,imputed
+Argentina,ARG,1994,453,236,1.92,0.03,imputed,imputed
+Argentina,ARG,1995,456,239,1.91,0.04,imputed,imputed
+Argentina,ARG,1996,460,241,1.91,0.04,estimate,imputed
+Argentina,ARG,1997,463,241,1.92,0.03,imputed,imputed
+Argentina,ARG,1998,466,241,1.93,0.04,imputed,imputed
+Argentina,ARG,1999,470,240,1.96,0.03,estimate,estimate
+Argentina,ARG,2000,473,245,1.93,0.03,imputed,imputed
+Argentina,ARG,2001,476,248,1.92,0.03,imputed,imputed
+Argentina,ARG,2002,480,250,1.92,0.03,estimate,estimate
+Argentina,ARG,2003,482,252,1.91,0.03,imputed,imputed
+Argentina,ARG,2004,486,255,1.91,0.03,imputed,imputed
+Argentina,ARG,2005,489,257,1.90,0.03,imputed,imputed
+Argentina,ARG,2006,490,260,1.88,0.02,estimate,estimate
+Argentina,ARG,2007,500,270,1.85,0.02,estimate,estimate
+Argentina,ARG,2008,538,283,1.90,0.02,imputed,imputed
+Argentina,ARG,2009,577,300,1.92,0.02,imputed,estimate
+Argentina,ARG,2010,620,300,2.07,0.02,estimate,estimate
+Argentina,ARG,2011,620,300,2.07,0.02,estimate,estimate
+Argentina,ARG,2012,650,400,1.62,0.02,estimate,estimate
+Argentina,ARG,2013,669,384,1.74,0.02,imputed,imputed
+Argentina,ARG,2014,689,372,1.85,0.03,imputed,imputed
+Argentina,ARG,2015,715,382,1.87,0.03,imputed,imputed
+Argentina,ARG,2016,691,396,1.74,0.02,estimate,imputed
+Argentina,ARG,2017,688,389,1.77,0.02,imputed,imputed
+Argentina,ARG,2018,684,378,1.81,0.02,imputed,imputed
+Argentina,ARG,2019,681,375,1.81,0.02,imputed,imputed
+Argentina,ARG,2020,679,374,1.81,0.02,imputed,imputed
+Argentina,ARG,2021,690,383,1.80,0.02,imputed,imputed
+Argentina,ARG,2022,690,384,1.80,0.02,imputed,imputed
+Argentina,ARG,2023,691,386,1.79,0.02,imputed,imputed
+Argentina,ARG,2024,693,389,1.78,0.02,imputed,imputed
+Australia,AUS,1980,3500,1430,2.45,0.38,estimate,estimate
+Australia,AUS,1981,3250,1450,2.24,0.26,estimate,estimate
+Australia,AUS,1982,3450,1480,2.33,0.33,estimate,estimate
+Australia,AUS,1983,3600,1560,2.31,0.43,estimate,estimate
+Australia,AUS,1984,3700,1700,2.18,0.32,estimate,estimate
+Australia,AUS,1985,4000,1950,2.05,0.35,estimate,estimate
+Australia,AUS,1986,4900,2300,2.13,0.50,estimate,estimate
+Australia,AUS,1987,4500,2400,1.88,0.36,estimate,estimate
+Australia,AUS,1988,4900,2600,1.88,0.43,estimate,estimate
+Australia,AUS,1989,5000,2900,1.72,0.39,estimate,estimate
+Australia,AUS,1990,5000,3000,1.67,0.38,estimate,estimate
+Australia,AUS,1991,9000,3100,2.90,0.70,estimate,estimate
+Australia,AUS,1992,9500,3900,2.44,0.72,estimate,estimate
+Australia,AUS,1993,10000,4600,2.17,0.78,estimate,estimate
+Australia,AUS,1994,11000,4670,2.36,0.79,estimate,estimate
+Australia,AUS,1995,12500,4700,2.66,1.19,estimate,estimate
+Australia,AUS,1996,13000,4730,2.75,1.01,estimate,estimate
+Australia,AUS,1997,15000,4800,3.12,0.94,estimate,estimate
+Australia,AUS,1998,17500,4850,3.61,1.33,estimate,estimate
+Australia,AUS,1999,18000,5000,3.60,1.09,estimate,estimate
+Australia,AUS,2000,21000,5840,3.60,1.45,estimate,estimate
+Australia,AUS,2001,20100,2157,9.32,1.29,other source,official
+Australia,AUS,2002,20600,2727,7.55,1.11,other source,official
+Australia,AUS,2003,22200,3555,6.24,1.25,other source,official
+Australia,AUS,2004,25300,5053,5.01,1.57,other source,official
+Australia,AUS,2005,35600,5580,6.38,1.93,other source,official
+Australia,AUS,2006,35000,6978,5.02,1.68,other source,official
+Australia,AUS,2007,58500,9376,6.24,2.55,other source,official
+Australia,AUS,2008,57400,12013,4.78,2.32,other source,official
+Australia,AUS,2009,80400,17465,4.60,3.33,other source,official
+Australia,AUS,2010,86100,23797,3.62,3.34,other source,official
+Australia,AUS,2011,82900,25666,3.23,2.68,other source,official
+Australia,AUS,2012,109200,26058,4.19,3.74,other source,official
+Australia,AUS,2013,161600,28586,5.65,5.45,other source,official
+Australia,AUS,2014,152470,28060,5.43,5.53,estimate,official
+Australia,AUS,2015,155300,28190,5.51,5.73,estimate,official
+Australia,AUS,2016,174660,28553,6.12,6.09,estimate,official
+Australia,AUS,2017,185980,29282,6.35,5.97,estimate,official
+Australia,AUS,2018,173000,31361,5.52,5.20,estimate,official
+Australia,AUS,2019,212000,37903,5.59,5.93,estimate,official
+Australia,AUS,2020,258000,43967,5.87,6.19,estimate,official
+Australia,AUS,2021,316000,51560,6.13,7.84,estimate,official
+Australia,AUS,2022,365000,56299,6.48,10.04,estimate,official
+Australia,AUS,2023,320000,58892,5.43,9.03,estimate,official
+Australia,AUS,2024,370000,60586,6.11,9.36,estimate,official
+Azerbaijan,AZE,1992,253,1171,0.22,0.02,official,official
+Azerbaijan,AZE,1993,218,1146,0.19,0.02,official,official
+Azerbaijan,AZE,1994,204,1138,0.18,0.01,official,official
+Azerbaijan,AZE,1995,204,1116,0.18,0.02,official,official
+Azerbaijan,AZE,1996,202,896,0.23,0.02,official,official
+Azerbaijan,AZE,1997,193,845,0.23,0.01,official,official
+Azerbaijan,AZE,1998,246,765,0.32,0.02,official,official
+Azerbaijan,AZE,1999,93,464,0.20,0.01,official,official
+Azerbaijan,AZE,2000,119,562,0.21,0.01,official,official
+Azerbaijan,AZE,2001,178,614,0.29,0.01,official,official
+Azerbaijan,AZE,2002,255,806,0.32,0.01,official,official
+Azerbaijan,AZE,2003,197,676,0.29,0.01,official,official
+Azerbaijan,AZE,2004,267,606,0.44,0.02,official,official
+Azerbaijan,AZE,2005,252,622,0.41,0.01,official,official
+Azerbaijan,AZE,2006,527,480,1.10,0.03,official,official
+Azerbaijan,AZE,2007,502,403,1.25,0.02,official,official
+Azerbaijan,AZE,2008,500,411,1.22,0.02,official,official
+Azerbaijan,AZE,2009,505,426,1.19,0.02,official,official
+Azerbaijan,AZE,2010,521,430,1.21,0.02,official,official
+Azerbaijan,AZE,2011,559,434,1.29,0.02,official,official
+Azerbaijan,AZE,2012,565,385,1.47,0.02,official,official
+Azerbaijan,AZE,2013,651,388,1.68,0.02,official,official
+Azerbaijan,AZE,2014,497,429,1.16,0.02,official,official
+Azerbaijan,AZE,2015,1100,436,2.52,0.04,official,official
+Azerbaijan,AZE,2016,1059,438,2.42,0.04,official,official
+Azerbaijan,AZE,2017,1088,456,2.39,0.03,official,official
+Azerbaijan,AZE,2018,1037,328,3.16,0.03,official,official
+Azerbaijan,AZE,2019,916,574,1.59,0.03,official,official
+Azerbaijan,AZE,2020,1469,944,1.56,0.04,official,official
+Azerbaijan,AZE,2021,3116,1425,2.19,0.08,official,official
+Azerbaijan,AZE,2022,5318,1687,3.15,0.15,official,official
+Azerbaijan,AZE,2023,4236,2030,2.09,0.12,official,official
+Azerbaijan,AZE,2024,3579,1463,2.45,0.09,imputed,imputed
+Belgium,BEL,2018,0,0,,0.00,official,official
+Belgium,BEL,2019,0,0,,0.00,official,official
+Belgium,BEL,2020,0,0,,0.00,official,official
+Belgium,BEL,2021,0,0,,0.00,official,official
+Belgium,BEL,2022,0,0,,0.00,official,official
+Belgium,BEL,2023,0,0,,0.00,official,official
+Belgium,BEL,2024,0,0,,0.00,official,official
+Bosnia and Herzegovina,BIH,1992,200,167,1.20,0.02,estimate,imputed
+Bosnia and Herzegovina,BIH,1993,140,114,1.23,0.01,estimate,imputed
+Bosnia and Herzegovina,BIH,1994,219,174,1.26,0.02,imputed,imputed
+Bosnia and Herzegovina,BIH,1995,204,160,1.27,0.02,imputed,imputed
+Bosnia and Herzegovina,BIH,1996,120,93,1.29,0.01,estimate,imputed
+Bosnia and Herzegovina,BIH,1997,80,62,1.30,0.01,estimate,imputed
+Bosnia and Herzegovina,BIH,1998,72,55,1.31,0.01,estimate,imputed
+Bosnia and Herzegovina,BIH,1999,70,53,1.31,0.00,estimate,imputed
+Bosnia and Herzegovina,BIH,2000,71,54,1.32,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2001,66,50,1.33,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2002,74,55,1.34,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2003,64,47,1.35,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2004,86,63,1.36,0.01,imputed,imputed
+Bosnia and Herzegovina,BIH,2005,82,60,1.37,0.00,imputed,imputed
+Bosnia and Herzegovina,BIH,2006,57,41,1.37,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2007,55,39,1.40,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2008,48,34,1.43,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2009,49,33,1.47,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2010,80,53,1.50,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2011,86,56,1.54,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2012,49,31,1.57,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2013,49,30,1.61,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2014,55,33,1.65,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2015,59,35,1.68,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2016,59,34,1.72,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2017,47,27,1.75,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2018,85,47,1.80,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2019,84,44,1.92,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2020,80,42,1.89,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2021,75,40,1.89,0.00,official,imputed
+Bosnia and Herzegovina,BIH,2022,18,9,2.00,0.00,official,official
+Bosnia and Herzegovina,BIH,2023,36,10,3.60,0.00,official,official
+Bosnia and Herzegovina,BIH,2024,36,10,3.60,0.00,official,official
+Bulgaria,BGR,1961,2097,,,0.28,official,
+Bulgaria,BGR,1962,1124,,,0.26,official,
+Bulgaria,BGR,1963,1707,,,0.30,official,
+Bulgaria,BGR,1964,1802,,,0.29,official,
+Bulgaria,BGR,1965,1340,,,0.22,official,
+Bulgaria,BGR,1966,1748,,,0.29,official,
+Bulgaria,BGR,1967,2736,,,0.38,official,
+Bulgaria,BGR,1968,2591,,,0.37,official,
+Bulgaria,BGR,1969,2893,,,0.51,official,
+Bulgaria,BGR,1970,2052,,,0.30,official,
+Bulgaria,BGR,1971,1092,,,0.19,official,
+Bulgaria,BGR,1972,1870,,,0.27,official,
+Bulgaria,BGR,1973,1889,,,0.30,official,
+Bulgaria,BGR,1974,1325,,,0.15,official,
+Bulgaria,BGR,1975,1262,,,0.17,official,
+Bulgaria,BGR,1976,2199,,,0.24,official,
+Bulgaria,BGR,1977,1975,,,0.24,official,
+Bulgaria,BGR,1978,1947,,,0.22,official,
+Bulgaria,BGR,1979,2295,,,0.28,official,
+Bulgaria,BGR,1980,2052,,,0.22,official,
+Bulgaria,BGR,1981,1957,,,0.16,official,
+Bulgaria,BGR,1982,1094,,,0.10,official,
+Bulgaria,BGR,1983,1699,,,0.20,official,
+Bulgaria,BGR,1984,556,,,0.05,official,
+Bulgaria,BGR,1985,960,1200,0.80,0.08,official,estimate
+Bulgaria,BGR,1986,2229,2800,0.80,0.23,official,estimate
+Bulgaria,BGR,1987,1179,1500,0.79,0.09,official,estimate
+Bulgaria,BGR,1988,1097,1400,0.78,0.10,official,estimate
+Bulgaria,BGR,1989,2159,2700,0.80,0.17,official,estimate
+Bulgaria,BGR,1990,2044,2600,0.79,0.16,official,estimate
+Bulgaria,BGR,1991,1194,1500,0.80,0.09,official,estimate
+Bulgaria,BGR,1992,1115,1400,0.80,0.08,estimate,estimate
+Bulgaria,BGR,1993,1036,1300,0.80,0.08,estimate,estimate
+Bulgaria,BGR,1994,957,1200,0.80,0.07,estimate,estimate
+Bulgaria,BGR,1995,878,1000,0.88,0.08,estimate,estimate
+Bulgaria,BGR,1996,799,1000,0.80,0.06,estimate,estimate
+Bulgaria,BGR,1997,800,1000,0.80,0.05,other source,other source
+Bulgaria,BGR,1998,500,2100,0.24,0.04,official,official
+Bulgaria,BGR,1999,350,900,0.39,0.02,other source,official
+Bulgaria,BGR,2000,400,1200,0.33,0.03,other source,other source
+Bulgaria,BGR,2001,960,2474,0.39,0.06,other source,official
+Bulgaria,BGR,2002,1371,3513,0.39,0.07,official,official
+Bulgaria,BGR,2003,572,2674,0.21,0.03,official,official
+Bulgaria,BGR,2004,531,1912,0.28,0.03,official,official
+Bulgaria,BGR,2005,243,1586,0.15,0.01,official,official
+Bulgaria,BGR,2006,161,1571,0.10,0.01,official,official
+Bulgaria,BGR,2007,245,1921,0.13,0.01,official,official
+Bulgaria,BGR,2008,100,1900,0.05,0.00,official,official
+Bulgaria,BGR,2009,50,500,0.10,0.00,official,official
+Bulgaria,BGR,2010,368,1171,0.31,0.01,official,official
+Bulgaria,BGR,2011,673,1136,0.59,0.02,official,official
+Bulgaria,BGR,2012,293,803,0.36,0.01,official,official
+Bulgaria,BGR,2013,999,553,1.81,0.03,official,official
+Bulgaria,BGR,2014,438,627,0.70,0.02,official,official
+Bulgaria,BGR,2015,424,574,0.74,0.02,official,official
+Bulgaria,BGR,2016,841,987,0.85,0.03,official,official
+Bulgaria,BGR,2017,713,944,0.76,0.02,official,official
+Bulgaria,BGR,2018,1290,1090,1.18,0.04,official,official
+Bulgaria,BGR,2019,720,1010,0.71,0.02,official,official
+Bulgaria,BGR,2020,470,930,0.51,0.01,official,official
+Bulgaria,BGR,2021,830,1280,0.65,0.02,official,official
+Bulgaria,BGR,2022,960,1510,0.64,0.03,official,official
+Bulgaria,BGR,2023,620,1080,0.57,0.02,official,official
+Bulgaria,BGR,2024,1140,1840,0.62,0.03,official,official
+Burkina Faso,BFA,1990,750,1500,0.50,0.06,estimate,estimate
+Burkina Faso,BFA,1991,745,1500,0.50,0.06,imputed,estimate
+Burkina Faso,BFA,1992,746,1500,0.50,0.06,imputed,estimate
+Burkina Faso,BFA,1993,747,1500,0.50,0.06,imputed,estimate
+Burkina Faso,BFA,1994,900,1800,0.50,0.07,estimate,estimate
+Burkina Faso,BFA,1995,925,1853,0.50,0.09,imputed,imputed
+Burkina Faso,BFA,1996,965,1931,0.50,0.07,imputed,imputed
+Burkina Faso,BFA,1997,1000,2000,0.50,0.06,estimate,estimate
+Burkina Faso,BFA,1998,1061,2116,0.50,0.08,imputed,imputed
+Burkina Faso,BFA,1999,1119,2231,0.50,0.07,imputed,imputed
+Burkina Faso,BFA,2000,1250,2500,0.50,0.09,estimate,estimate
+Burkina Faso,BFA,2001,1209,2404,0.50,0.08,imputed,imputed
+Burkina Faso,BFA,2002,1230,2444,0.50,0.07,imputed,imputed
+Burkina Faso,BFA,2003,1249,2478,0.50,0.07,imputed,imputed
+Burkina Faso,BFA,2004,1267,2500,0.51,0.08,imputed,imputed
+Burkina Faso,BFA,2005,1270,2487,0.51,0.07,imputed,imputed
+Burkina Faso,BFA,2006,1291,2505,0.52,0.06,imputed,imputed
+Burkina Faso,BFA,2007,1300,2520,0.52,0.06,estimate,estimate
+Burkina Faso,BFA,2008,1338,2520,0.53,0.05,imputed,estimate
+Burkina Faso,BFA,2009,1450,2550,0.57,0.06,estimate,estimate
+Burkina Faso,BFA,2010,1413,2579,0.55,0.05,imputed,imputed
+Burkina Faso,BFA,2011,1405,2600,0.54,0.05,imputed,estimate
+Burkina Faso,BFA,2012,1414,2600,0.54,0.05,imputed,estimate
+Burkina Faso,BFA,2013,1426,2600,0.55,0.05,imputed,estimate
+Burkina Faso,BFA,2014,1489,2709,0.55,0.05,imputed,imputed
+Burkina Faso,BFA,2015,1548,2808,0.55,0.06,imputed,imputed
+Burkina Faso,BFA,2016,1624,2936,0.55,0.06,imputed,imputed
+Burkina Faso,BFA,2017,1700,3067,0.55,0.05,estimate,imputed
+Burkina Faso,BFA,2018,2200,3964,0.55,0.07,estimate,imputed
+Burkina Faso,BFA,2019,1841,3322,0.55,0.05,estimate,estimate
+Burkina Faso,BFA,2020,1914,3451,0.55,0.05,estimate,estimate
+Burkina Faso,BFA,2021,1985,3579,0.55,0.05,estimate,estimate
+Burkina Faso,BFA,2022,1913,3451,0.55,0.05,estimate,estimate
+Burkina Faso,BFA,2023,1937,3494,0.55,0.05,estimate,estimate
+Burkina Faso,BFA,2024,1945,3508,0.55,0.05,estimate,estimate
+Chile,CHL,1961,0,,,0.00,official,
+Chile,CHL,1962,0,,,0.00,official,
+Chile,CHL,1963,0,,,0.00,official,
+Chile,CHL,1964,0,,,0.00,official,
+Chile,CHL,1965,0,,,0.00,official,
+Chile,CHL,1966,0,,,0.00,official,
+Chile,CHL,1967,0,,,0.00,official,
+Chile,CHL,1968,0,,,0.00,official,
+Chile,CHL,1969,0,,,0.00,official,
+Chile,CHL,1970,0,,,0.00,official,
+Chile,CHL,1971,0,,,0.00,official,
+Chile,CHL,1972,0,,,0.00,official,
+Chile,CHL,1973,0,,,0.00,official,
+Chile,CHL,1974,475,,,0.06,official,
+Chile,CHL,1975,750,,,0.10,official,
+Chile,CHL,1976,900,,,0.10,estimate,
+Chile,CHL,1977,1050,,,0.13,official,
+Chile,CHL,1978,1100,,,0.12,estimate,
+Chile,CHL,1979,1100,,,0.13,official,
+Chile,CHL,1980,1200,,,0.13,estimate,
+Chile,CHL,1981,1330,,,0.11,official,
+Chile,CHL,1982,1430,,,0.14,official,
+Chile,CHL,1983,1320,,,0.16,official,
+Chile,CHL,1984,1560,,,0.13,official,
+Chile,CHL,1985,1760,3200,0.55,0.15,official,estimate
+Chile,CHL,1986,1850,3200,0.58,0.19,official,estimate
+Chile,CHL,1987,1450,2600,0.56,0.12,official,estimate
+Chile,CHL,1988,1750,3200,0.55,0.15,official,estimate
+Chile,CHL,1989,2050,3700,0.55,0.16,official,estimate
+Chile,CHL,1990,2240,4000,0.56,0.17,official,estimate
+Chile,CHL,1991,2400,4300,0.56,0.19,official,estimate
+Chile,CHL,1992,2500,4158,0.60,0.19,official,imputed
+Chile,CHL,1993,2600,4054,0.64,0.20,official,imputed
+Chile,CHL,1994,2700,4275,0.63,0.20,official,official
+Chile,CHL,1995,2800,4436,0.63,0.27,official,official
+Chile,CHL,1996,5200,4900,1.06,0.40,official,official
+Chile,CHL,1997,5800,5300,1.09,0.36,official,official
+Chile,CHL,1998,6100,5800,1.05,0.47,official,official
+Chile,CHL,1999,7400,5900,1.25,0.45,official,official
+Chile,CHL,2000,8140,6036,1.35,0.56,official,official
+Chile,CHL,2001,8600,6086,1.41,0.55,official,official
+Chile,CHL,2002,9100,5880,1.55,0.49,official,official
+Chile,CHL,2003,8800,5900,1.49,0.50,official,official
+Chile,CHL,2004,9000,6000,1.50,0.56,official,estimate
+Chile,CHL,2005,9800,5800,1.69,0.53,official,official
+Chile,CHL,2006,15000,5800,2.59,0.72,official,official
+Chile,CHL,2007,17000,5800,2.93,0.74,official,official
+Chile,CHL,2008,18000,6200,2.90,0.73,estimate,official
+Chile,CHL,2009,20000,6900,2.90,0.83,estimate,official
+Chile,CHL,2010,22610,7617,2.97,0.88,imputed,official
+Chile,CHL,2011,27366,8545,3.20,0.88,imputed,official
+Chile,CHL,2012,28897,8621,3.35,0.99,imputed,official
+Chile,CHL,2013,29883,8548,3.50,1.01,imputed,official
+Chile,CHL,2014,31354,8569,3.66,1.14,imputed,official
+Chile,CHL,2015,31709,8089,3.92,1.17,imputed,official
+Chile,CHL,2016,33801,8113,4.17,1.18,imputed,official
+Chile,CHL,2017,36619,8341,4.39,1.18,imputed,official
+Chile,CHL,2018,40788,8863,4.60,1.23,imputed,official
+Chile,CHL,2019,42588,8867,4.80,1.19,imputed,official
+Chile,CHL,2020,45276,9057,5.00,1.09,imputed,official
+Chile,CHL,2021,48805,9387,5.20,1.21,imputed,official
+Chile,CHL,2022,49039,9401,5.22,1.35,imputed,official
+Chile,CHL,2023,46844,8724,5.37,1.32,imputed,official
+Chile,CHL,2024,45972,8324,5.52,1.16,imputed,official
+"China, mainland",CHN,1961,5000,,,0.66,estimate,
+"China, mainland",CHN,1962,5500,,,1.26,estimate,
+"China, mainland",CHN,1963,5800,,,1.00,estimate,
+"China, mainland",CHN,1964,6500,,,1.03,estimate,
+"China, mainland",CHN,1965,7500,,,1.24,estimate,
+"China, mainland",CHN,1966,8000,,,1.32,estimate,
+"China, mainland",CHN,1967,7800,,,1.08,estimate,
+"China, mainland",CHN,1968,8000,,,1.13,estimate,
+"China, mainland",CHN,1969,8500,,,1.50,estimate,
+"China, mainland",CHN,1970,7800,,,1.15,estimate,
+"China, mainland",CHN,1971,8500,,,1.46,estimate,
+"China, mainland",CHN,1972,8600,,,1.23,estimate,
+"China, mainland",CHN,1973,9000,,,1.45,estimate,
+"China, mainland",CHN,1974,10000,,,1.17,estimate,
+"China, mainland",CHN,1975,10500,,,1.40,estimate,
+"China, mainland",CHN,1976,9000,,,0.97,estimate,
+"China, mainland",CHN,1977,10000,,,1.23,estimate,
+"China, mainland",CHN,1978,11000,,,1.22,estimate,
+"China, mainland",CHN,1979,12000,,,1.44,estimate,
+"China, mainland",CHN,1980,12500,,,1.36,estimate,
+"China, mainland",CHN,1981,10500,,,0.85,estimate,
+"China, mainland",CHN,1982,11000,,,1.05,estimate,
+"China, mainland",CHN,1983,12000,,,1.42,estimate,
+"China, mainland",CHN,1984,12500,,,1.07,estimate,
+"China, mainland",CHN,1985,13000,7700,1.69,1.13,estimate,estimate
+"China, mainland",CHN,1986,14000,8300,1.69,1.43,estimate,estimate
+"China, mainland",CHN,1987,15000,8900,1.69,1.20,estimate,estimate
+"China, mainland",CHN,1988,14500,8600,1.69,1.27,estimate,estimate
+"China, mainland",CHN,1989,16000,9400,1.70,1.26,estimate,estimate
+"China, mainland",CHN,1990,17000,10000,1.70,1.29,estimate,estimate
+"China, mainland",CHN,1991,18000,10500,1.71,1.40,estimate,estimate
+"China, mainland",CHN,1992,18500,10900,1.70,1.40,estimate,estimate
+"China, mainland",CHN,1993,17000,9849,1.73,1.33,estimate,imputed
+"China, mainland",CHN,1994,18000,10329,1.74,1.30,estimate,imputed
+"China, mainland",CHN,1995,19000,11000,1.73,1.81,estimate,estimate
+"China, mainland",CHN,1996,22000,12094,1.82,1.70,estimate,imputed
+"China, mainland",CHN,1997,23000,12000,1.92,1.44,estimate,estimate
+"China, mainland",CHN,1998,20000,12500,1.60,1.53,estimate,estimate
+"China, mainland",CHN,1999,22500,10500,2.14,1.36,estimate,estimate
+"China, mainland",CHN,2000,17000,8000,2.12,1.17,estimate,estimate
+"China, mainland",CHN,2001,20000,10000,2.00,1.29,estimate,estimate
+"China, mainland",CHN,2002,22000,10591,2.08,1.19,estimate,imputed
+"China, mainland",CHN,2003,23000,10785,2.13,1.30,estimate,imputed
+"China, mainland",CHN,2004,24000,11000,2.18,1.49,estimate,estimate
+"China, mainland",CHN,2005,25000,12000,2.08,1.35,estimate,estimate
+"China, mainland",CHN,2006,28000,12014,2.33,1.34,estimate,imputed
+"China, mainland",CHN,2007,30000,12239,2.45,1.31,estimate,imputed
+"China, mainland",CHN,2008,32000,12327,2.60,1.29,estimate,imputed
+"China, mainland",CHN,2009,35000,12500,2.80,1.45,estimate,estimate
+"China, mainland",CHN,2010,38000,13000,2.92,1.48,estimate,estimate
+"China, mainland",CHN,2011,42000,14000,3.00,1.36,estimate,estimate
+"China, mainland",CHN,2012,43000,14500,2.97,1.47,estimate,estimate
+"China, mainland",CHN,2013,43000,14500,2.97,1.45,estimate,estimate
+"China, mainland",CHN,2014,42905,13994,3.07,1.56,imputed,imputed
+"China, mainland",CHN,2015,43080,13493,3.19,1.59,imputed,imputed
+"China, mainland",CHN,2016,43271,13194,3.28,1.51,imputed,imputed
+"China, mainland",CHN,2017,86000,12881,6.68,2.76,other source,imputed
+"China, mainland",CHN,2018,86000,25355,3.39,2.58,other source,imputed
+"China, mainland",CHN,2019,90000,26110,3.45,2.52,other source,imputed
+"China, mainland",CHN,2020,88000,22251,3.95,2.11,other source,imputed
+"China, mainland",CHN,2021,84000,19570,4.29,2.08,other source,imputed
+"China, mainland",CHN,2022,104000,24223,4.29,2.86,other source,imputed
+"China, mainland",CHN,2023,10000,2281,4.38,0.28,other source,imputed
+"China, mainland",CHN,2024,48000,10431,4.60,1.21,other source,imputed
+Croatia,HRV,1992,1294,900,1.44,0.10,official,estimate
+Croatia,HRV,1993,1573,937,1.68,0.12,official,imputed
+Croatia,HRV,1994,2031,1124,1.81,0.15,official,imputed
+Croatia,HRV,1995,1757,903,1.95,0.17,official,imputed
+Croatia,HRV,1996,1969,897,2.19,0.15,official,imputed
+Croatia,HRV,1997,2033,1120,1.81,0.13,official,imputed
+Croatia,HRV,1998,2138,914,2.34,0.16,official,imputed
+Croatia,HRV,1999,3315,990,3.35,0.20,official,estimate
+Croatia,HRV,2000,2357,356,6.62,0.16,official,official
+Croatia,HRV,2001,2146,341,6.29,0.14,official,official
+Croatia,HRV,2002,2175,333,6.53,0.12,official,official
+Croatia,HRV,2003,1297,325,3.99,0.07,official,official
+Croatia,HRV,2004,1091,379,2.88,0.07,official,official
+Croatia,HRV,2005,777,432,1.80,0.04,official,official
+Croatia,HRV,2006,568,440,1.29,0.03,official,official
+Croatia,HRV,2007,536,440,1.22,0.02,official,official
+Croatia,HRV,2008,651,455,1.43,0.03,official,official
+Croatia,HRV,2009,1493,455,3.28,0.06,official,official
+Croatia,HRV,2010,143,206,0.69,0.01,official,official
+Croatia,HRV,2011,143,200,0.71,0.00,official,official
+Croatia,HRV,2012,158,255,0.62,0.01,official,official
+Croatia,HRV,2013,74,220,0.34,0.00,official,official
+Croatia,HRV,2014,69,282,0.24,0.00,official,official
+Croatia,HRV,2015,272,315,0.86,0.01,official,official
+Croatia,HRV,2016,233,430,0.54,0.01,official,official
+Croatia,HRV,2017,61,459,0.13,0.00,official,official
+Croatia,HRV,2018,60,420,0.14,0.00,official,official
+Croatia,HRV,2019,250,620,0.40,0.01,official,official
+Croatia,HRV,2020,780,810,0.96,0.02,official,official
+Croatia,HRV,2021,70,810,0.09,0.00,official,official
+Croatia,HRV,2022,130,1040,0.12,0.00,official,official
+Croatia,HRV,2023,130,1070,0.12,0.00,official,official
+Croatia,HRV,2024,430,1070,0.40,0.01,official,official
+Cyprus,CYP,1961,2438,5800,0.42,0.32,official,estimate
+Cyprus,CYP,1962,2540,5800,0.44,0.58,official,estimate
+Cyprus,CYP,1963,2604,5800,0.45,0.45,official,estimate
+Cyprus,CYP,1964,2438,5800,0.42,0.39,official,estimate
+Cyprus,CYP,1965,3280,8500,0.39,0.54,official,estimate
+Cyprus,CYP,1966,3556,8500,0.42,0.59,official,estimate
+Cyprus,CYP,1967,4064,9500,0.43,0.56,official,estimate
+Cyprus,CYP,1968,5080,12000,0.42,0.72,official,estimate
+Cyprus,CYP,1969,5080,9500,0.53,0.90,official,estimate
+Cyprus,CYP,1970,4064,8696,0.47,0.60,official,official
+Cyprus,CYP,1971,4064,8696,0.47,0.70,official,official
+Cyprus,CYP,1972,4064,9365,0.43,0.58,official,official
+Cyprus,CYP,1973,1016,9365,0.11,0.16,official,official
+Cyprus,CYP,1974,3556,8428,0.42,0.42,official,official
+Cyprus,CYP,1975,3048,8027,0.38,0.41,official,official
+Cyprus,CYP,1976,3759,8161,0.46,0.40,official,official
+Cyprus,CYP,1977,4064,8227,0.49,0.50,official,official
+Cyprus,CYP,1978,4267,4816,0.89,0.47,official,official
+Cyprus,CYP,1979,2438,4950,0.49,0.29,official,official
+Cyprus,CYP,1980,3048,5084,0.60,0.33,official,official
+Cyprus,CYP,1981,3353,5485,0.61,0.27,official,official
+Cyprus,CYP,1982,1930,5485,0.35,0.18,official,official
+Cyprus,CYP,1983,3600,5512,0.65,0.43,official,official
+Cyprus,CYP,1984,3500,5512,0.64,0.30,official,official
+Cyprus,CYP,1985,1600,4013,0.40,0.14,official,official
+Cyprus,CYP,1986,3000,4013,0.75,0.31,official,official
+Cyprus,CYP,1987,1400,4014,0.35,0.11,official,official
+Cyprus,CYP,1988,1800,4050,0.44,0.16,official,official
+Cyprus,CYP,1989,2000,4080,0.49,0.16,official,official
+Cyprus,CYP,1990,1900,4100,0.46,0.14,official,official
+Cyprus,CYP,1991,1300,4100,0.32,0.10,official,official
+Cyprus,CYP,1992,1200,4050,0.30,0.09,official,official
+Cyprus,CYP,1993,2800,4050,0.69,0.22,official,official
+Cyprus,CYP,1994,550,3000,0.18,0.04,official,official
+Cyprus,CYP,1995,3500,3050,1.15,0.33,official,official
+Cyprus,CYP,1996,1250,3100,0.40,0.10,official,official
+Cyprus,CYP,1997,1360,3100,0.44,0.09,official,official
+Cyprus,CYP,1998,1600,3200,0.50,0.12,official,official
+Cyprus,CYP,1999,1100,3250,0.34,0.07,official,official
+Cyprus,CYP,2000,1800,3260,0.55,0.12,official,official
+Cyprus,CYP,2001,500,3300,0.15,0.03,official,official
+Cyprus,CYP,2002,2000,3600,0.56,0.11,official,official
+Cyprus,CYP,2003,650,4613,0.14,0.04,official,official
+Cyprus,CYP,2004,693,4979,0.14,0.04,official,official
+Cyprus,CYP,2005,909,5029,0.18,0.05,official,official
+Cyprus,CYP,2006,660,5100,0.13,0.03,official,official
+Cyprus,CYP,2007,668,5032,0.13,0.03,official,official
+Cyprus,CYP,2008,432,3550,0.12,0.02,official,official
+Cyprus,CYP,2009,332,4171,0.08,0.01,official,official
+Cyprus,CYP,2010,510,3102,0.16,0.02,official,official
+Cyprus,CYP,2011,953,3059,0.31,0.03,official,official
+Cyprus,CYP,2012,186,2838,0.07,0.01,official,official
+Cyprus,CYP,2013,418,2729,0.15,0.01,official,official
+Cyprus,CYP,2014,354,2527,0.14,0.01,official,official
+Cyprus,CYP,2015,367,2612,0.14,0.01,official,official
+Cyprus,CYP,2016,282,2375,0.12,0.01,official,official
+Cyprus,CYP,2017,263,2195,0.12,0.01,official,official
+Cyprus,CYP,2018,350,2310,0.15,0.01,official,official
+Cyprus,CYP,2019,340,2710,0.13,0.01,official,official
+Cyprus,CYP,2020,470,2380,0.20,0.01,official,official
+Cyprus,CYP,2021,360,2120,0.17,0.01,official,official
+Cyprus,CYP,2022,420,2250,0.19,0.01,official,official
+Cyprus,CYP,2023,380,1930,0.20,0.01,official,official
+Cyprus,CYP,2024,370,1890,0.20,0.01,official,official
+Côte d'Ivoire,CIV,1961,0,,,0.00,official,
+Côte d'Ivoire,CIV,1962,0,,,0.00,official,
+Côte d'Ivoire,CIV,1963,0,,,0.00,official,
+Côte d'Ivoire,CIV,1964,0,,,0.00,official,
+Côte d'Ivoire,CIV,1965,0,,,0.00,official,
+Côte d'Ivoire,CIV,1966,0,,,0.00,official,
+Côte d'Ivoire,CIV,1967,0,,,0.00,official,
+Côte d'Ivoire,CIV,1968,0,,,0.00,official,
+Côte d'Ivoire,CIV,1969,0,,,0.00,official,
+Côte d'Ivoire,CIV,1970,0,,,0.00,official,
+Côte d'Ivoire,CIV,1971,0,,,0.00,official,
+Côte d'Ivoire,CIV,1972,0,,,0.00,official,
+Côte d'Ivoire,CIV,1973,0,,,0.00,official,
+Côte d'Ivoire,CIV,1974,0,,,0.00,official,
+Côte d'Ivoire,CIV,1975,0,,,0.00,official,
+Côte d'Ivoire,CIV,1976,0,,,0.00,official,
+Côte d'Ivoire,CIV,1977,0,,,0.00,official,
+Côte d'Ivoire,CIV,1978,30,,,0.00,estimate,
+Côte d'Ivoire,CIV,1979,35,,,0.00,estimate,
+Côte d'Ivoire,CIV,1980,50,,,0.01,estimate,
+Côte d'Ivoire,CIV,1981,150,,,0.01,estimate,
+Côte d'Ivoire,CIV,1982,150,,,0.01,estimate,
+Côte d'Ivoire,CIV,1983,160,,,0.02,estimate,
+Côte d'Ivoire,CIV,1984,150,,,0.01,estimate,
+Côte d'Ivoire,CIV,1985,150,,,0.01,estimate,
+Côte d'Ivoire,CIV,1986,150,,,0.02,estimate,
+Côte d'Ivoire,CIV,1987,150,,,0.01,estimate,
+Côte d'Ivoire,CIV,1988,150,,,0.01,estimate,
+Côte d'Ivoire,CIV,1989,150,,,0.01,estimate,
+Côte d'Ivoire,CIV,1995,300,548,0.55,0.03,estimate,imputed
+Côte d'Ivoire,CIV,1996,313,572,0.55,0.02,imputed,imputed
+Côte d'Ivoire,CIV,1997,320,583,0.55,0.02,official,imputed
+Côte d'Ivoire,CIV,1998,400,732,0.55,0.03,estimate,imputed
+Côte d'Ivoire,CIV,1999,491,900,0.55,0.03,imputed,estimate
+Côte d'Ivoire,CIV,2000,520,950,0.55,0.04,estimate,estimate
+Côte d'Ivoire,CIV,2001,573,1050,0.55,0.04,imputed,estimate
+Côte d'Ivoire,CIV,2002,600,1100,0.55,0.03,estimate,estimate
+Côte d'Ivoire,CIV,2003,650,1150,0.57,0.04,estimate,estimate
+Côte d'Ivoire,CIV,2004,700,1250,0.56,0.04,estimate,estimate
+Côte d'Ivoire,CIV,2005,750,1300,0.58,0.04,estimate,estimate
+Côte d'Ivoire,CIV,2006,800,1450,0.55,0.04,estimate,estimate
+Côte d'Ivoire,CIV,2007,926,1650,0.56,0.04,imputed,estimate
+Côte d'Ivoire,CIV,2008,1045,1850,0.56,0.04,imputed,estimate
+Côte d'Ivoire,CIV,2009,1050,1900,0.55,0.04,estimate,estimate
+Côte d'Ivoire,CIV,2010,1100,2000,0.55,0.04,estimate,estimate
+Côte d'Ivoire,CIV,2011,1385,2380,0.58,0.04,imputed,estimate
+Côte d'Ivoire,CIV,2012,1480,2400,0.62,0.05,estimate,estimate
+Côte d'Ivoire,CIV,2013,1500,2400,0.62,0.05,estimate,estimate
+Côte d'Ivoire,CIV,2014,1563,2575,0.61,0.06,imputed,imputed
+Côte d'Ivoire,CIV,2015,1776,2941,0.60,0.07,imputed,imputed
+Côte d'Ivoire,CIV,2016,1613,2639,0.61,0.06,estimate,estimate
+Côte d'Ivoire,CIV,2017,1651,2852,0.58,0.05,estimate,imputed
+Côte d'Ivoire,CIV,2018,1723,2921,0.59,0.05,imputed,imputed
+Côte d'Ivoire,CIV,2019,1662,2804,0.59,0.05,estimate,estimate
+Côte d'Ivoire,CIV,2020,1695,2832,0.60,0.04,imputed,imputed
+Côte d'Ivoire,CIV,2021,1693,2852,0.59,0.04,estimate,estimate
+Côte d'Ivoire,CIV,2022,1684,2830,0.59,0.05,estimate,estimate
+Côte d'Ivoire,CIV,2023,1691,2838,0.60,0.05,estimate,estimate
+Côte d'Ivoire,CIV,2024,1689,2840,0.59,0.04,estimate,estimate
+Estonia,EST,2018,0,0,,0.00,official,official
+Estonia,EST,2019,0,0,,0.00,official,official
+Estonia,EST,2020,0,0,,0.00,official,official
+Estonia,EST,2021,0,0,,0.00,official,official
+Estonia,EST,2022,0,0,,0.00,official,official
+Estonia,EST,2023,0,0,,0.00,official,official
+Estonia,EST,2024,0,0,,0.00,official,official
+Eswatini,SWZ,1997,700,720,0.97,0.04,estimate,estimate
+Eswatini,SWZ,1998,808,857,0.94,0.06,imputed,imputed
+Eswatini,SWZ,1999,841,889,0.95,0.05,imputed,imputed
+Eswatini,SWZ,2000,875,926,0.94,0.06,imputed,imputed
+Eswatini,SWZ,2001,1700,1800,0.94,0.11,estimate,estimate
+Eswatini,SWZ,2002,700,720,0.97,0.04,estimate,estimate
+Eswatini,SWZ,2003,500,520,0.96,0.03,estimate,estimate
+Eswatini,SWZ,2004,480,500,0.96,0.03,estimate,estimate
+Eswatini,SWZ,2005,834,839,0.99,0.05,imputed,imputed
+Eswatini,SWZ,2006,750,800,0.94,0.04,estimate,estimate
+Eswatini,SWZ,2007,879,850,1.03,0.04,imputed,imputed
+Eswatini,SWZ,2008,908,830,1.09,0.04,imputed,estimate
+Eswatini,SWZ,2009,951,830,1.15,0.04,imputed,estimate
+Eswatini,SWZ,2010,1005,840,1.20,0.04,imputed,estimate
+Eswatini,SWZ,2011,1050,840,1.25,0.03,imputed,estimate
+Eswatini,SWZ,2012,1250,820,1.52,0.04,estimate,estimate
+Eswatini,SWZ,2013,1025,759,1.35,0.03,imputed,imputed
+Eswatini,SWZ,2014,993,712,1.40,0.04,imputed,imputed
+Eswatini,SWZ,2015,1023,710,1.44,0.04,imputed,imputed
+Eswatini,SWZ,2016,1026,697,1.47,0.04,imputed,imputed
+Eswatini,SWZ,2017,1030,681,1.51,0.03,imputed,imputed
+Eswatini,SWZ,2018,1037,672,1.54,0.03,imputed,imputed
+Eswatini,SWZ,2019,1045,663,1.58,0.03,imputed,imputed
+Eswatini,SWZ,2020,1048,656,1.60,0.03,imputed,imputed
+Eswatini,SWZ,2021,1055,664,1.59,0.03,imputed,estimate
+Eswatini,SWZ,2022,1045,661,1.58,0.03,imputed,estimate
+Eswatini,SWZ,2023,1053,660,1.59,0.03,imputed,estimate
+Eswatini,SWZ,2024,1060,662,1.60,0.03,imputed,estimate
+Finland,FIN,2018,0,0,,0.00,official,official
+Finland,FIN,2019,0,0,,0.00,official,official
+Finland,FIN,2020,0,0,,0.00,official,official
+Finland,FIN,2021,0,0,,0.00,official,official
+Finland,FIN,2022,0,0,,0.00,official,official
+Finland,FIN,2023,0,0,,0.00,official,official
+Finland,FIN,2024,0,0,,0.00,official,official
+France,FRA,1961,3680,,,0.49,official,
+France,FRA,1962,1760,,,0.40,official,
+France,FRA,1963,3620,,,0.63,official,
+France,FRA,1964,1990,,,0.32,official,
+France,FRA,1965,1970,,,0.33,official,
+France,FRA,1966,1340,,,0.22,official,
+France,FRA,1967,1558,,,0.22,official,
+France,FRA,1968,2010,,,0.28,official,
+France,FRA,1969,2637,,,0.47,official,
+France,FRA,1970,2630,,,0.39,official,
+France,FRA,1971,2210,,,0.38,official,
+France,FRA,1972,3890,,,0.56,official,
+France,FRA,1973,4000,,,0.64,official,
+France,FRA,1974,4260,,,0.50,official,
+France,FRA,1975,3419,,,0.45,official,
+France,FRA,1976,3725,,,0.40,official,
+France,FRA,1977,1280,,,0.16,official,
+France,FRA,1978,3880,,,0.43,official,
+France,FRA,1979,3580,,,0.43,official,
+France,FRA,1980,3700,,,0.40,official,
+France,FRA,1981,3500,,,0.28,official,
+France,FRA,1982,3400,,,0.33,official,
+France,FRA,1983,4400,,,0.52,official,
+France,FRA,1984,3000,,,0.26,official,
+France,FRA,1985,4000,1700,2.35,0.35,official,estimate
+France,FRA,1986,4290,1700,2.52,0.44,official,estimate
+France,FRA,1987,4500,1700,2.65,0.36,official,estimate
+France,FRA,1988,2800,1700,1.65,0.25,official,estimate
+France,FRA,1989,3561,1690,2.11,0.28,official,official
+France,FRA,1990,4200,1700,2.47,0.32,official,estimate
+France,FRA,1991,4968,1599,3.11,0.39,official,official
+France,FRA,1992,4631,1648,2.81,0.35,official,official
+France,FRA,1993,2779,1820,1.53,0.22,official,official
+France,FRA,1994,3950,1921,2.06,0.29,official,official
+France,FRA,1995,2218,1887,1.18,0.21,official,official
+France,FRA,1996,2089,1795,1.16,0.16,official,official
+France,FRA,1997,2659,1826,1.46,0.17,official,official
+France,FRA,1998,1650,1806,0.91,0.13,official,official
+France,FRA,1999,1855,1741,1.07,0.11,official,official
+France,FRA,2000,2025,1602,1.26,0.14,official,official
+France,FRA,2001,1614,1421,1.14,0.10,official,official
+France,FRA,2002,2224,1381,1.61,0.12,official,official
+France,FRA,2003,1908,1401,1.36,0.11,official,official
+France,FRA,2004,2257,1367,1.65,0.14,official,official
+France,FRA,2005,2020,1357,1.49,0.11,official,official
+France,FRA,2006,1780,1315,1.35,0.09,official,official
+France,FRA,2007,1591,1293,1.23,0.07,official,official
+France,FRA,2008,1042,1273,0.82,0.04,official,official
+France,FRA,2009,1100,1293,0.85,0.05,official,official
+France,FRA,2010,713,1262,0.57,0.03,official,official
+France,FRA,2011,635,1255,0.51,0.02,official,official
+France,FRA,2012,988,1194,0.83,0.03,official,official
+France,FRA,2013,630,1059,0.59,0.02,official,official
+France,FRA,2014,1067,1134,0.94,0.04,official,official
+France,FRA,2015,780,1124,0.69,0.03,official,official
+France,FRA,2016,1139,1201,0.95,0.04,official,official
+France,FRA,2017,1078,1242,0.87,0.03,official,official
+France,FRA,2018,1130,1220,0.93,0.03,official,official
+France,FRA,2019,1130,1180,0.96,0.03,official,official
+France,FRA,2020,2060,2110,0.98,0.05,official,official
+France,FRA,2021,1940,2210,0.88,0.05,official,official
+France,FRA,2022,2520,2210,1.14,0.07,official,official
+France,FRA,2023,2130,2330,0.91,0.06,official,official
+France,FRA,2024,2180,2720,0.80,0.06,official,official
+Gambia,GMB,2011,0,0,,0.00,estimate,estimate
+Gambia,GMB,2013,0,0,,0.00,estimate,estimate
+Georgia,GEO,1992,850,900,0.94,0.06,estimate,other source
+Georgia,GEO,1993,566,700,0.81,0.04,imputed,other source
+Georgia,GEO,1994,150,700,0.21,0.01,official,other source
+Georgia,GEO,1995,1000,800,1.25,0.10,estimate,other source
+Georgia,GEO,1996,800,800,1.00,0.06,estimate,other source
+Georgia,GEO,1997,1000,1125,0.89,0.06,official,imputed
+Georgia,GEO,1998,1000,1111,0.90,0.08,official,imputed
+Georgia,GEO,1999,1000,1096,0.91,0.06,other source,imputed
+Georgia,GEO,2000,1000,1205,0.83,0.07,other source,imputed
+Georgia,GEO,2001,800,911,0.88,0.05,other source,imputed
+Georgia,GEO,2002,773,887,0.87,0.04,imputed,imputed
+Georgia,GEO,2003,777,880,0.88,0.04,imputed,imputed
+Georgia,GEO,2004,771,863,0.89,0.05,imputed,imputed
+Georgia,GEO,2005,752,829,0.91,0.04,imputed,imputed
+Georgia,GEO,2006,650,700,0.93,0.03,estimate,estimate
+Georgia,GEO,2007,770,780,0.99,0.03,estimate,estimate
+Georgia,GEO,2008,800,800,1.00,0.03,estimate,estimate
+Georgia,GEO,2009,700,700,1.00,0.03,estimate,estimate
+Georgia,GEO,2010,826,841,0.98,0.03,imputed,imputed
+Georgia,GEO,2011,857,869,0.99,0.03,imputed,imputed
+Georgia,GEO,2012,889,900,0.99,0.03,imputed,estimate
+Georgia,GEO,2013,999,1000,1.00,0.03,imputed,estimate
+Georgia,GEO,2014,984,1000,0.98,0.04,imputed,estimate
+Georgia,GEO,2015,923,936,0.99,0.03,imputed,imputed
+Georgia,GEO,2016,969,979,0.99,0.03,estimate,estimate
+Georgia,GEO,2017,950,958,0.99,0.03,imputed,imputed
+Georgia,GEO,2018,939,946,0.99,0.03,imputed,imputed
+Georgia,GEO,2019,944,945,1.00,0.03,imputed,imputed
+Georgia,GEO,2020,969,962,1.01,0.02,imputed,imputed
+Georgia,GEO,2021,986,972,1.01,0.02,imputed,imputed
+Georgia,GEO,2022,976,965,1.01,0.03,imputed,imputed
+Georgia,GEO,2023,985,969,1.02,0.03,imputed,imputed
+Georgia,GEO,2024,982,974,1.01,0.02,estimate,imputed
+Greece,GRC,1961,41146,,,5.44,official,
+Greece,GRC,1962,24059,,,5.51,official,
+Greece,GRC,1963,28018,,,4.85,official,
+Greece,GRC,1964,27087,,,4.29,official,
+Greece,GRC,1965,28991,,,4.79,official,
+Greece,GRC,1966,30700,,,5.06,official,
+Greece,GRC,1967,38504,,,5.35,official,
+Greece,GRC,1968,31018,,,4.37,official,
+Greece,GRC,1969,27208,,,4.80,official,
+Greece,GRC,1970,24347,,,3.60,official,
+Greece,GRC,1971,18671,,,3.22,official,
+Greece,GRC,1972,26241,,,3.75,official,
+Greece,GRC,1973,26760,,,4.31,official,
+Greece,GRC,1974,32089,,,3.75,official,
+Greece,GRC,1975,41632,,,5.53,official,
+Greece,GRC,1976,35595,,,3.83,official,
+Greece,GRC,1977,31108,,,3.83,official,
+Greece,GRC,1978,41504,,,4.59,official,
+Greece,GRC,1979,29800,,,3.57,official,
+Greece,GRC,1980,41000,,,4.46,official,
+Greece,GRC,1981,73181,,,5.94,official,
+Greece,GRC,1982,49782,,,4.76,official,
+Greece,GRC,1983,59231,,,7.00,official,
+Greece,GRC,1984,53688,,,4.60,official,
+Greece,GRC,1985,57168,42000,1.36,4.99,official,official
+Greece,GRC,1986,51823,41900,1.24,5.31,official,official
+Greece,GRC,1987,34186,40800,0.84,2.73,official,official
+Greece,GRC,1988,62213,40100,1.55,5.45,official,official
+Greece,GRC,1989,62677,39600,1.58,4.92,official,official
+Greece,GRC,1990,53394,39000,1.37,4.06,official,official
+Greece,GRC,1991,56185,37500,1.50,4.36,official,official
+Greece,GRC,1992,61869,35650,1.74,4.69,official,official
+Greece,GRC,1993,56659,25831,2.19,4.44,official,official
+Greece,GRC,1994,58859,25223,2.33,4.25,official,official
+Greece,GRC,1995,57577,24846,2.32,5.50,official,official
+Greece,GRC,1996,51359,24076,2.13,3.97,official,official
+Greece,GRC,1997,56046,23678,2.37,3.52,official,official
+Greece,GRC,1998,40344,23086,1.75,3.08,official,official
+Greece,GRC,1999,60425,22850,2.64,3.65,official,official
+Greece,GRC,2000,50951,22367,2.28,3.51,official,official
+Greece,GRC,2001,55116,21258,2.59,3.55,official,official
+Greece,GRC,2002,38130,20276,1.88,2.06,official,official
+Greece,GRC,2003,36502,19606,1.86,2.06,official,official
+Greece,GRC,2004,48177,18133,2.66,2.99,official,official
+Greece,GRC,2005,48194,17613,2.74,2.61,official,official
+Greece,GRC,2006,50708,17291,2.93,2.43,official,official
+Greece,GRC,2007,45689,16675,2.74,2.00,official,official
+Greece,GRC,2008,45989,16576,2.77,1.86,official,official
+Greece,GRC,2009,39581,16498,2.40,1.64,official,official
+Greece,GRC,2010,43247,16121,2.68,1.68,official,official
+Greece,GRC,2011,40105,15850,2.53,1.30,official,official
+Greece,GRC,2012,41866,15605,2.68,1.44,official,official
+Greece,GRC,2013,39165,15287,2.56,1.32,official,official
+Greece,GRC,2014,36898,11622,3.17,1.34,official,official
+Greece,GRC,2015,37565,11859,3.17,1.39,official,official
+Greece,GRC,2016,38563,12128,3.18,1.34,official,official
+Greece,GRC,2017,42999,13166,3.27,1.38,official,official
+Greece,GRC,2018,26710,14140,1.89,0.80,official,official
+Greece,GRC,2019,21950,15130,1.45,0.61,official,official
+Greece,GRC,2020,28240,23710,1.19,0.68,official,official
+Greece,GRC,2021,26790,17660,1.52,0.66,official,official
+Greece,GRC,2022,39680,18440,2.15,1.09,official,official
+Greece,GRC,2023,36730,18680,1.97,1.04,official,official
+Greece,GRC,2024,30780,17980,1.71,0.78,official,official
+Hungary,HUN,1961,1000,,,0.13,official,
+Hungary,HUN,1962,3300,,,0.76,official,
+Hungary,HUN,1963,1000,,,0.17,official,
+Hungary,HUN,1964,800,,,0.13,official,
+Hungary,HUN,1965,2000,,,0.33,official,
+Hungary,HUN,1966,1203,,,0.20,official,
+Hungary,HUN,1967,1653,,,0.23,official,
+Hungary,HUN,1968,1114,,,0.16,official,
+Hungary,HUN,1969,1427,,,0.25,official,
+Hungary,HUN,1970,1703,,,0.25,official,
+Hungary,HUN,1971,1687,,,0.29,official,
+Hungary,HUN,1972,1783,,,0.25,official,
+Hungary,HUN,1973,1571,,,0.25,official,
+Hungary,HUN,1974,1642,,,0.19,official,
+Hungary,HUN,1975,1920,,,0.26,official,
+Hungary,HUN,1976,2122,,,0.23,official,
+Hungary,HUN,1977,1425,,,0.18,official,
+Hungary,HUN,1978,1558,,,0.17,official,
+Hungary,HUN,1979,1384,,,0.17,official,
+Hungary,HUN,1980,1144,,,0.12,official,
+Hungary,HUN,1981,1162,,,0.09,official,
+Hungary,HUN,1982,1084,,,0.10,official,
+Hungary,HUN,1983,1141,,,0.13,official,
+Hungary,HUN,1984,1214,,,0.10,official,
+Hungary,HUN,1985,821,485,1.69,0.07,official,estimate
+Hungary,HUN,1986,701,415,1.69,0.07,official,estimate
+Hungary,HUN,1987,466,275,1.69,0.04,official,estimate
+Hungary,HUN,1988,427,250,1.71,0.04,official,estimate
+Hungary,HUN,1989,505,300,1.68,0.04,official,estimate
+Hungary,HUN,1990,483,289,1.67,0.04,official,estimate
+Hungary,HUN,1991,417,250,1.67,0.03,official,estimate
+Hungary,HUN,1992,406,355,1.14,0.03,official,imputed
+Hungary,HUN,1993,397,359,1.11,0.03,official,imputed
+Hungary,HUN,1994,400,374,1.07,0.03,official,imputed
+Hungary,HUN,1995,300,290,1.03,0.03,official,imputed
+Hungary,HUN,1996,400,406,0.99,0.03,official,imputed
+Hungary,HUN,1997,409,426,0.96,0.03,imputed,imputed
+Hungary,HUN,1998,470,600,0.78,0.04,official,estimate
+Hungary,HUN,1999,788,1000,0.79,0.05,official,estimate
+Hungary,HUN,2000,680,900,0.76,0.05,official,estimate
+Hungary,HUN,2001,207,300,0.69,0.01,official,estimate
+Hungary,HUN,2002,225,248,0.91,0.01,official,official
+Hungary,HUN,2003,257,358,0.72,0.01,official,official
+Hungary,HUN,2004,347,344,1.01,0.02,official,official
+Hungary,HUN,2005,323,372,0.87,0.02,official,official
+Hungary,HUN,2006,279,221,1.26,0.01,official,official
+Hungary,HUN,2007,182,207,0.88,0.01,official,official
+Hungary,HUN,2008,161,206,0.78,0.01,official,official
+Hungary,HUN,2009,144,215,0.67,0.01,official,official
+Hungary,HUN,2010,105,189,0.56,0.00,official,official
+Hungary,HUN,2011,102,162,0.63,0.00,official,official
+Hungary,HUN,2012,80,150,0.53,0.00,official,official
+Hungary,HUN,2013,130,170,0.76,0.00,official,official
+Hungary,HUN,2014,140,180,0.78,0.01,official,official
+Hungary,HUN,2015,154,190,0.81,0.01,official,official
+Hungary,HUN,2016,99,196,0.51,0.00,official,official
+Hungary,HUN,2017,101,210,0.48,0.00,official,official
+Hungary,HUN,2018,110,260,0.42,0.00,official,official
+Hungary,HUN,2019,130,310,0.42,0.00,official,official
+Hungary,HUN,2020,130,350,0.37,0.00,official,official
+Hungary,HUN,2021,190,390,0.49,0.00,official,official
+Hungary,HUN,2022,410,420,0.98,0.01,official,official
+Hungary,HUN,2023,350,430,0.81,0.01,official,official
+Hungary,HUN,2024,390,420,0.93,0.01,official,official
+India,IND,2011,14000,23000,0.61,0.45,official,official
+India,IND,2012,4000,22000,0.18,0.14,official,official
+India,IND,2013,9000,21000,0.43,0.30,official,official
+India,IND,2014,13000,21000,0.62,0.47,official,official
+India,IND,2015,10000,21000,0.48,0.37,official,official
+India,IND,2016,7933,11685,0.68,0.28,official,official
+India,IND,2017,7061,12075,0.58,0.23,official,official
+India,IND,2018,13688,10584,1.29,0.41,official,official
+India,IND,2019,10967,10432,1.05,0.31,official,official
+India,IND,2020,10874,8954,1.21,0.26,official,official
+India,IND,2021,11282,10156,1.11,0.28,official,official
+India,IND,2022,12046,10282,1.17,0.33,official,official
+India,IND,2023,12455,9944,1.25,0.35,official,official
+India,IND,2024,12345,9680,1.28,0.31,official,official
+Iran (Islamic Republic of),IRN,1961,24000,15000,1.60,3.17,official,estimate
+Iran (Islamic Republic of),IRN,1962,30000,15000,2.00,6.87,official,estimate
+Iran (Islamic Republic of),IRN,1963,20000,13000,1.54,3.46,official,estimate
+Iran (Islamic Republic of),IRN,1964,20000,13000,1.54,3.17,official,estimate
+Iran (Islamic Republic of),IRN,1965,23000,13000,1.77,3.80,official,estimate
+Iran (Islamic Republic of),IRN,1966,6000,9000,0.67,0.99,official,estimate
+Iran (Islamic Republic of),IRN,1967,20000,15000,1.33,2.78,official,estimate
+Iran (Islamic Republic of),IRN,1968,34000,20000,1.70,4.79,official,estimate
+Iran (Islamic Republic of),IRN,1969,29000,20000,1.45,5.12,official,estimate
+Iran (Islamic Republic of),IRN,1970,25000,20000,1.25,3.69,official,estimate
+Iran (Islamic Republic of),IRN,1971,47000,30000,1.57,8.09,official,estimate
+Iran (Islamic Republic of),IRN,1972,57000,30000,1.90,8.14,official,estimate
+Iran (Islamic Republic of),IRN,1973,49000,30000,1.63,7.89,official,estimate
+Iran (Islamic Republic of),IRN,1974,46000,30000,1.53,5.38,official,estimate
+Iran (Islamic Republic of),IRN,1975,43000,30000,1.43,5.72,other source,estimate
+Iran (Islamic Republic of),IRN,1976,50000,30000,1.67,5.38,official,estimate
+Iran (Islamic Republic of),IRN,1977,45000,30000,1.50,5.54,estimate,estimate
+Iran (Islamic Republic of),IRN,1978,55000,30000,1.83,6.08,estimate,estimate
+Iran (Islamic Republic of),IRN,1979,48000,30000,1.60,5.76,estimate,estimate
+Iran (Islamic Republic of),IRN,1980,50000,30000,1.67,5.44,estimate,estimate
+Iran (Islamic Republic of),IRN,1981,42203,30000,1.41,3.43,official,estimate
+Iran (Islamic Republic of),IRN,1982,57457,28489,2.02,5.49,official,official
+Iran (Islamic Republic of),IRN,1983,62115,33398,1.86,7.34,official,official
+Iran (Islamic Republic of),IRN,1984,68889,33924,2.03,5.91,official,official
+Iran (Islamic Republic of),IRN,1985,59507,33232,1.79,5.19,official,official
+Iran (Islamic Republic of),IRN,1986,74793,36109,2.07,7.66,official,official
+Iran (Islamic Republic of),IRN,1987,63247,36476,1.73,5.05,official,official
+Iran (Islamic Republic of),IRN,1988,64196,37230,1.72,5.62,official,official
+Iran (Islamic Republic of),IRN,1989,66522,38182,1.74,5.22,official,official
+Iran (Islamic Republic of),IRN,1990,69866,43567,1.60,5.31,official,official
+Iran (Islamic Republic of),IRN,1991,65544,41503,1.58,5.09,official,official
+Iran (Islamic Republic of),IRN,1992,72213,45511,1.59,5.48,official,official
+Iran (Islamic Republic of),IRN,1993,84397,53686,1.57,6.62,official,official
+Iran (Islamic Republic of),IRN,1994,99873,56547,1.77,7.21,official,official
+Iran (Islamic Republic of),IRN,1995,79632,64507,1.23,7.60,official,official
+Iran (Islamic Republic of),IRN,1996,91158,69693,1.31,7.06,official,official
+Iran (Islamic Republic of),IRN,1997,74396,76974,0.97,4.67,official,official
+Iran (Islamic Republic of),IRN,1998,111996,86812,1.29,8.54,official,official
+Iran (Islamic Republic of),IRN,1999,95900,89100,1.08,5.79,official,official
+Iran (Islamic Republic of),IRN,2000,78582,89996,0.87,5.41,official,official
+Iran (Islamic Republic of),IRN,2001,97152,105103,0.92,6.26,official,official
+Iran (Islamic Republic of),IRN,2002,107445,111601,0.96,5.81,official,official
+Iran (Islamic Republic of),IRN,2003,120280,113829,1.06,6.79,official,official
+Iran (Islamic Republic of),IRN,2004,71200,120289,0.59,4.42,official,official
+Iran (Islamic Republic of),IRN,2005,98684,128613,0.77,5.34,official,official
+Iran (Islamic Republic of),IRN,2006,175720,152319,1.15,8.43,official,official
+Iran (Islamic Republic of),IRN,2007,156217,153482,1.02,6.82,official,official
+Iran (Islamic Republic of),IRN,2008,118780,142909,0.83,4.80,official,official
+Iran (Islamic Republic of),IRN,2009,123866,191350,0.65,5.13,official,official
+Iran (Islamic Republic of),IRN,2010,121427,142835,0.85,4.71,official,official
+Iran (Islamic Republic of),IRN,2011,119322,125811,0.95,3.86,official,official
+Iran (Islamic Republic of),IRN,2012,120464,135077,0.89,4.13,official,official
+Iran (Islamic Republic of),IRN,2013,155527,180027,0.86,5.25,official,official
+Iran (Islamic Republic of),IRN,2014,136338,92564,1.47,4.95,official,official
+Iran (Islamic Republic of),IRN,2015,146000,93000,1.57,5.39,official,official
+Iran (Islamic Republic of),IRN,2016,111845,59809,1.87,3.90,official,imputed
+Iran (Islamic Republic of),IRN,2017,129566,50856,2.55,4.16,official,official
+Iran (Islamic Republic of),IRN,2018,200882,89421,2.25,6.04,official,imputed
+Iran (Islamic Republic of),IRN,2019,177015,79597,2.22,4.95,official,official
+Iran (Islamic Republic of),IRN,2020,141737,63062,2.25,3.40,imputed,imputed
+Iran (Islamic Republic of),IRN,2021,100049,44688,2.24,2.48,official,imputed
+Iran (Islamic Republic of),IRN,2022,88561,39331,2.25,2.44,official,imputed
+Iran (Islamic Republic of),IRN,2023,116279,51310,2.27,3.28,imputed,imputed
+Iran (Islamic Republic of),IRN,2024,132106,57649,2.29,3.34,imputed,imputed
+Iraq,IRQ,1961,300,,,0.04,estimate,
+Iraq,IRQ,1962,300,,,0.07,estimate,
+Iraq,IRQ,1963,350,,,0.06,estimate,
+Iraq,IRQ,1964,350,,,0.06,estimate,
+Iraq,IRQ,1965,370,,,0.06,estimate,
+Iraq,IRQ,1966,380,,,0.06,estimate,
+Iraq,IRQ,1967,350,,,0.05,estimate,
+Iraq,IRQ,1968,350,,,0.05,estimate,
+Iraq,IRQ,1969,450,,,0.08,estimate,
+Iraq,IRQ,1970,480,,,0.07,estimate,
+Iraq,IRQ,1971,506,,,0.09,official,
+Iraq,IRQ,1972,510,,,0.07,estimate,
+Iraq,IRQ,1973,450,,,0.07,estimate,
+Iraq,IRQ,1974,400,,,0.05,estimate,
+Iraq,IRQ,1975,550,,,0.07,estimate,
+Iraq,IRQ,1976,560,,,0.06,estimate,
+Iraq,IRQ,1977,570,,,0.07,estimate,
+Iraq,IRQ,1978,580,,,0.06,estimate,
+Iraq,IRQ,1979,590,,,0.07,estimate,
+Iraq,IRQ,1980,600,,,0.07,estimate,
+Iraq,IRQ,1981,600,,,0.05,estimate,
+Iraq,IRQ,1982,650,,,0.06,estimate,
+Iraq,IRQ,1983,700,,,0.08,estimate,
+Iraq,IRQ,1984,700,,,0.06,estimate,
+Iraq,IRQ,1985,700,470,1.49,0.06,estimate,estimate
+Iraq,IRQ,1986,750,470,1.60,0.08,estimate,estimate
+Iraq,IRQ,1987,700,470,1.49,0.06,estimate,estimate
+Iraq,IRQ,1988,720,470,1.53,0.06,estimate,estimate
+Iraq,IRQ,1989,740,470,1.57,0.06,estimate,estimate
+Iraq,IRQ,1990,750,485,1.55,0.06,estimate,estimate
+Iraq,IRQ,1991,600,515,1.17,0.05,estimate,imputed
+Iraq,IRQ,1992,650,557,1.17,0.05,estimate,imputed
+Iraq,IRQ,1993,700,600,1.17,0.05,estimate,imputed
+Iraq,IRQ,1994,680,582,1.17,0.05,estimate,imputed
+Iraq,IRQ,1995,610,522,1.17,0.06,estimate,imputed
+Iraq,IRQ,1996,600,518,1.16,0.05,estimate,imputed
+Iraq,IRQ,1997,591,507,1.17,0.04,imputed,imputed
+Iraq,IRQ,1998,610,475,1.28,0.05,estimate,estimate
+Iraq,IRQ,1999,550,482,1.14,0.03,estimate,imputed
+Iraq,IRQ,2000,500,470,1.06,0.03,estimate,estimate
+Iraq,IRQ,2001,519,457,1.13,0.03,imputed,imputed
+Iraq,IRQ,2002,440,400,1.10,0.02,estimate,estimate
+Iraq,IRQ,2003,430,378,1.14,0.02,estimate,imputed
+Iraq,IRQ,2004,471,414,1.14,0.03,imputed,imputed
+Iraq,IRQ,2005,400,351,1.14,0.02,estimate,imputed
+Iraq,IRQ,2006,537,470,1.14,0.03,imputed,estimate
+Iraq,IRQ,2007,390,450,0.87,0.02,estimate,estimate
+Iraq,IRQ,2008,441,387,1.14,0.02,imputed,imputed
+Iraq,IRQ,2009,465,395,1.18,0.02,imputed,imputed
+Iraq,IRQ,2010,453,372,1.22,0.02,imputed,imputed
+Iraq,IRQ,2011,469,373,1.26,0.02,imputed,imputed
+Iraq,IRQ,2012,560,320,1.75,0.02,estimate,estimate
+Iraq,IRQ,2013,465,346,1.34,0.02,imputed,imputed
+Iraq,IRQ,2014,443,336,1.32,0.02,imputed,imputed
+Iraq,IRQ,2015,456,332,1.37,0.02,imputed,imputed
+Iraq,IRQ,2016,442,338,1.31,0.02,imputed,estimate
+Iraq,IRQ,2017,433,323,1.34,0.01,imputed,imputed
+Iraq,IRQ,2018,428,331,1.29,0.01,imputed,estimate
+Iraq,IRQ,2019,424,320,1.33,0.01,imputed,imputed
+Iraq,IRQ,2020,425,314,1.35,0.01,imputed,imputed
+Iraq,IRQ,2021,429,314,1.37,0.01,imputed,imputed
+Iraq,IRQ,2022,434,313,1.39,0.01,imputed,imputed
+Iraq,IRQ,2023,432,314,1.38,0.01,imputed,estimate
+Iraq,IRQ,2024,431,313,1.37,0.01,imputed,estimate
+Ireland,IRL,2018,0,0,,0.00,official,official
+Ireland,IRL,2019,0,0,,0.00,official,official
+Ireland,IRL,2020,0,0,,0.00,official,official
+Ireland,IRL,2021,0,0,,0.00,official,official
+Ireland,IRL,2022,0,0,,0.00,official,official
+Ireland,IRL,2023,0,0,,0.00,official,official
+Ireland,IRL,2024,0,0,,0.00,official,official
+Israel,ISR,1961,150,1000,0.15,0.02,official,estimate
+Israel,ISR,1962,250,1100,0.23,0.06,official,estimate
+Israel,ISR,1963,450,1200,0.38,0.08,official,estimate
+Israel,ISR,1964,600,1300,0.46,0.09,official,estimate
+Israel,ISR,1965,800,1700,0.47,0.13,official,estimate
+Israel,ISR,1966,750,1900,0.39,0.12,official,estimate
+Israel,ISR,1967,1200,2300,0.52,0.17,official,estimate
+Israel,ISR,1968,1700,2400,0.71,0.24,official,estimate
+Israel,ISR,1969,1700,2500,0.68,0.30,official,estimate
+Israel,ISR,1970,1800,2600,0.69,0.27,official,estimate
+Israel,ISR,1971,2100,2700,0.78,0.36,official,estimate
+Israel,ISR,1972,3350,3300,1.02,0.48,official,estimate
+Israel,ISR,1973,2500,3800,0.66,0.40,official,estimate
+Israel,ISR,1974,3200,4300,0.74,0.37,official,estimate
+Israel,ISR,1975,3550,4700,0.76,0.47,official,estimate
+Israel,ISR,1976,4000,4100,0.98,0.43,official,official
+Israel,ISR,1977,4300,4100,1.05,0.53,official,official
+Israel,ISR,1978,4300,3870,1.11,0.48,official,official
+Israel,ISR,1979,4200,3530,1.19,0.50,official,official
+Israel,ISR,1980,3000,3660,0.82,0.33,official,official
+Israel,ISR,1981,3000,3171,0.95,0.24,official,official
+Israel,ISR,1982,2400,3230,0.74,0.23,official,official
+Israel,ISR,1983,2000,3230,0.62,0.24,official,official
+Israel,ISR,1984,3200,3060,1.05,0.27,official,official
+Israel,ISR,1985,1400,3520,0.40,0.12,official,official
+Israel,ISR,1986,3300,2970,1.11,0.34,official,official
+Israel,ISR,1987,1600,2910,0.55,0.13,official,official
+Israel,ISR,1988,2700,2940,0.92,0.24,official,official
+Israel,ISR,1989,2800,3000,0.93,0.22,official,official
+Israel,ISR,1990,3335,2747,1.21,0.25,official,official
+Israel,ISR,1991,3100,2733,1.13,0.24,official,official
+Israel,ISR,1992,3000,2690,1.12,0.23,official,official
+Israel,ISR,1993,3400,2660,1.28,0.27,official,official
+Israel,ISR,1994,2600,2400,1.08,0.19,official,official
+Israel,ISR,1995,3100,2390,1.30,0.30,official,official
+Israel,ISR,1996,3330,2680,1.24,0.26,official,official
+Israel,ISR,1997,4800,2410,1.99,0.30,official,official
+Israel,ISR,1998,3500,2779,1.26,0.27,official,official
+Israel,ISR,1999,3500,2775,1.26,0.21,official,official
+Israel,ISR,2000,5068,2762,1.83,0.35,official,official
+Israel,ISR,2001,4418,2780,1.59,0.28,official,official
+Israel,ISR,2002,9142,1961,4.66,0.49,official,official
+Israel,ISR,2003,4900,1743,2.81,0.28,official,official
+Israel,ISR,2004,4210,2500,1.68,0.26,official,estimate
+Israel,ISR,2005,9233,2754,3.35,0.50,official,imputed
+Israel,ISR,2006,9426,2700,3.49,0.45,official,other source
+Israel,ISR,2007,6478,2000,3.24,0.28,official,estimate
+Israel,ISR,2008,6276,1800,3.49,0.25,official,estimate
+Israel,ISR,2009,11762,3400,3.46,0.49,official,estimate
+Israel,ISR,2010,5500,599,9.19,0.21,official,imputed
+Israel,ISR,2011,6667,474,14.07,0.22,official,imputed
+Israel,ISR,2012,9000,348,25.86,0.31,official,official
+Israel,ISR,2013,8500,211,40.28,0.29,official,official
+Israel,ISR,2014,6700,360,18.61,0.24,official,official
+Israel,ISR,2015,6000,365,16.44,0.22,official,official
+Israel,ISR,2016,8500,380,22.37,0.30,official,official
+Israel,ISR,2017,8903,396,22.48,0.29,official,official
+Israel,ISR,2018,8503,397,21.42,0.26,official,official
+Israel,ISR,2019,10006,473,21.15,0.28,official,official
+Israel,ISR,2020,9228,527,17.51,0.22,official,official
+Israel,ISR,2021,10028,484,20.72,0.25,official,official
+Israel,ISR,2022,10803,460,23.48,0.30,official,official
+Israel,ISR,2023,10503,459,22.88,0.30,official,official
+Israel,ISR,2024,9005,379,23.76,0.23,official,official
+Italy,ITA,1961,328500,316000,1.04,43.42,official,other source
+Italy,ITA,1962,98900,313400,0.32,22.66,official,other source
+Italy,ITA,1963,215500,311300,0.69,37.31,official,other source
+Italy,ITA,1964,255800,309800,0.83,40.50,official,other source
+Italy,ITA,1965,226400,307000,0.74,37.42,official,other source
+Italy,ITA,1966,236900,304200,0.78,39.07,official,other source
+Italy,ITA,1967,245400,302000,0.81,34.11,official,other source
+Italy,ITA,1968,297100,299400,0.99,41.87,official,other source
+Italy,ITA,1969,191900,296500,0.65,33.87,official,other source
+Italy,ITA,1970,230600,296000,0.78,34.07,official,other source
+Italy,ITA,1971,134900,278600,0.48,23.23,official,other source
+Italy,ITA,1972,127700,248000,0.51,18.24,official,other source
+Italy,ITA,1973,60200,241300,0.25,9.69,official,other source
+Italy,ITA,1974,119200,242700,0.49,13.93,official,other source
+Italy,ITA,1975,103100,235400,0.44,13.70,official,other source
+Italy,ITA,1976,134000,228600,0.59,14.41,official,other source
+Italy,ITA,1977,176100,223000,0.79,21.68,official,other source
+Italy,ITA,1978,175000,215500,0.81,19.35,official,other source
+Italy,ITA,1979,101000,212000,0.48,12.11,official,other source
+Italy,ITA,1980,155600,206600,0.75,16.92,official,other source
+Italy,ITA,1981,266500,203400,1.31,21.65,official,other source
+Italy,ITA,1982,115000,199400,0.58,11.00,official,other source
+Italy,ITA,1983,127200,129015,0.99,15.02,official,official
+Italy,ITA,1984,100500,127543,0.79,8.62,official,official
+Italy,ITA,1985,105650,125835,0.84,9.22,official,official
+Italy,ITA,1986,122700,124525,0.99,12.56,official,official
+Italy,ITA,1987,121790,123657,0.98,9.73,official,official
+Italy,ITA,1988,114400,115749,0.99,10.02,official,official
+Italy,ITA,1989,97800,120544,0.81,7.68,official,official
+Italy,ITA,1990,94970,120430,0.79,7.22,official,official
+Italy,ITA,1991,126440,119333,1.06,9.82,official,official
+Italy,ITA,1992,99013,115144,0.86,7.51,official,official
+Italy,ITA,1993,99106,112410,0.88,7.77,official,official
+Italy,ITA,1994,89944,102459,0.88,6.50,official,official
+Italy,ITA,1995,90284,94633,0.95,8.62,official,official
+Italy,ITA,1996,84140,92985,0.90,6.51,official,official
+Italy,ITA,1997,104494,91166,1.15,6.56,official,official
+Italy,ITA,1998,87998,89432,0.98,6.71,official,official
+Italy,ITA,1999,103100,89078,1.16,6.22,official,official
+Italy,ITA,2000,104755,88500,1.18,7.21,official,official
+Italy,ITA,2001,104000,86708,1.20,6.70,official,official
+Italy,ITA,2002,104891,86040,1.22,5.67,official,official
+Italy,ITA,2003,91382,85145,1.07,5.16,official,official
+Italy,ITA,2004,105245,84073,1.25,6.54,official,official
+Italy,ITA,2005,118344,83124,1.42,6.40,official,official
+Italy,ITA,2006,112796,81737,1.38,5.41,official,official
+Italy,ITA,2007,112644,79955,1.41,4.92,official,official
+Italy,ITA,2008,118723,79518,1.49,4.80,official,official
+Italy,ITA,2009,106660,79464,1.34,4.41,official,official
+Italy,ITA,2010,108160,86184,1.25,4.20,official,official
+Italy,ITA,2011,104790,75453,1.39,3.39,official,official
+Italy,ITA,2012,89865,68437,1.31,3.08,official,official
+Italy,ITA,2013,72584,55573,1.31,2.45,official,official
+Italy,ITA,2014,74016,54780,1.35,2.69,official,official
+Italy,ITA,2015,70399,58112,1.21,2.60,official,official
+Italy,ITA,2016,74584,57421,1.30,2.60,official,official
+Italy,ITA,2017,79599,57598,1.38,2.56,official,official
+Italy,ITA,2018,79800,57990,1.38,2.40,official,official
+Italy,ITA,2019,77300,52040,1.49,2.16,official,official
+Italy,ITA,2020,80520,52650,1.53,1.93,official,official
+Italy,ITA,2021,71620,53720,1.33,1.78,official,official
+Italy,ITA,2022,74590,53890,1.38,2.05,official,official
+Italy,ITA,2023,77680,54100,1.44,2.19,official,official
+Italy,ITA,2024,74960,53390,1.40,1.90,official,official
+Jordan,JOR,1961,2000,1600,1.25,0.26,official,estimate
+Jordan,JOR,1962,3000,2500,1.20,0.69,official,estimate
+Jordan,JOR,1963,3000,2500,1.20,0.52,official,estimate
+Jordan,JOR,1964,3000,2500,1.20,0.47,official,estimate
+Jordan,JOR,1965,3283,2633,1.25,0.54,official,official
+Jordan,JOR,1966,3678,3014,1.22,0.61,official,official
+Jordan,JOR,1967,3840,3120,1.23,0.53,official,official
+Jordan,JOR,1968,1228,307,4.00,0.17,official,official
+Jordan,JOR,1969,83,54,1.54,0.01,official,official
+Jordan,JOR,1970,0,0,,0.00,estimate,estimate
+Jordan,JOR,1971,1226,500,2.45,0.21,official,official
+Jordan,JOR,1972,991,327,3.03,0.14,official,official
+Jordan,JOR,1973,207,102,2.03,0.03,official,official
+Jordan,JOR,1974,757,477,1.59,0.09,official,official
+Jordan,JOR,1975,557,777,0.72,0.07,official,official
+Jordan,JOR,1976,564,141,4.00,0.06,official,official
+Jordan,JOR,1977,1520,350,4.34,0.19,other source,official
+Jordan,JOR,1978,400,290,1.38,0.04,official,official
+Jordan,JOR,1979,898,454,1.98,0.11,official,official
+Jordan,JOR,1980,700,201,3.48,0.08,official,official
+Jordan,JOR,1981,465,99,4.70,0.04,official,official
+Jordan,JOR,1982,465,101,4.60,0.04,official,official
+Jordan,JOR,1983,500,250,2.00,0.06,official,estimate
+Jordan,JOR,1984,313,250,1.25,0.03,official,official
+Jordan,JOR,1985,1465,896,1.64,0.13,official,official
+Jordan,JOR,1986,504,421,1.20,0.05,official,official
+Jordan,JOR,1987,1088,524,2.08,0.09,official,official
+Jordan,JOR,1988,1119,515,2.17,0.10,official,official
+Jordan,JOR,1989,1178,522,2.26,0.09,official,official
+Jordan,JOR,1990,1260,522,2.41,0.10,official,official
+Jordan,JOR,1991,1891,522,3.62,0.15,official,official
+Jordan,JOR,1992,1905,510,3.74,0.14,official,official
+Jordan,JOR,1993,2037,477,4.27,0.16,official,official
+Jordan,JOR,1994,882,258,3.42,0.06,official,official
+Jordan,JOR,1995,1002,260,3.85,0.10,official,official
+Jordan,JOR,1996,963,260,3.70,0.07,official,official
+Jordan,JOR,1997,946,471,2.01,0.06,official,official
+Jordan,JOR,1998,1024,473,2.16,0.08,official,official
+Jordan,JOR,1999,1071,473,2.26,0.06,official,official
+Jordan,JOR,2000,1658,479,3.46,0.11,official,official
+Jordan,JOR,2001,1005,479,2.10,0.06,official,official
+Jordan,JOR,2002,2484,481,5.16,0.13,official,official
+Jordan,JOR,2003,2118,480,4.41,0.12,official,official
+Jordan,JOR,2004,2094,480,4.36,0.13,official,official
+Jordan,JOR,2005,2391,480,4.98,0.13,official,official
+Jordan,JOR,2006,3144,480,6.55,0.15,official,official
+Jordan,JOR,2007,1341,313,4.28,0.06,official,official
+Jordan,JOR,2008,1344,313,4.29,0.05,official,official
+Jordan,JOR,2009,1003,313,3.20,0.04,official,official
+Jordan,JOR,2010,2419,313,7.73,0.09,official,official
+Jordan,JOR,2011,1893,313,6.05,0.06,official,official
+Jordan,JOR,2012,1902,313,6.08,0.07,official,official
+Jordan,JOR,2013,2143,309,6.94,0.07,official,official
+Jordan,JOR,2014,2143,309,6.94,0.08,official,official
+Jordan,JOR,2015,3229,309,10.45,0.12,official,official
+Jordan,JOR,2016,3498,309,11.32,0.12,official,official
+Jordan,JOR,2017,1801,333,5.41,0.06,official,official
+Jordan,JOR,2018,1685,334,5.05,0.05,official,official
+Jordan,JOR,2019,1409,363,3.88,0.04,official,official
+Jordan,JOR,2020,1403,363,3.86,0.03,official,official
+Jordan,JOR,2021,1535,366,4.19,0.04,official,official
+Jordan,JOR,2022,1848,375,4.93,0.05,official,official
+Jordan,JOR,2023,2652,383,6.92,0.07,official,official
+Jordan,JOR,2024,1789,383,4.67,0.05,official,official
+Kazakhstan,KAZ,1995,200,100,2.00,0.02,estimate,estimate
+Kazakhstan,KAZ,1996,232,118,1.97,0.02,imputed,imputed
+Kazakhstan,KAZ,1997,239,122,1.95,0.01,imputed,imputed
+Kazakhstan,KAZ,1998,245,126,1.94,0.02,imputed,imputed
+Kazakhstan,KAZ,1999,251,131,1.92,0.02,imputed,imputed
+Kazakhstan,KAZ,2000,257,135,1.91,0.02,imputed,imputed
+Kazakhstan,KAZ,2001,263,139,1.89,0.02,imputed,imputed
+Kazakhstan,KAZ,2002,300,160,1.87,0.02,estimate,imputed
+Kazakhstan,KAZ,2003,268,145,1.85,0.02,imputed,imputed
+Kazakhstan,KAZ,2004,269,147,1.83,0.02,imputed,imputed
+Kazakhstan,KAZ,2005,271,151,1.79,0.01,imputed,imputed
+Kazakhstan,KAZ,2006,320,120,2.67,0.02,estimate,estimate
+Kazakhstan,KAZ,2007,300,184,1.63,0.01,estimate,imputed
+Kazakhstan,KAZ,2008,100,100,1.00,0.00,estimate,estimate
+Kazakhstan,KAZ,2009,144,99,1.46,0.01,imputed,imputed
+Kazakhstan,KAZ,2010,147,104,1.42,0.01,imputed,imputed
+Kazakhstan,KAZ,2011,147,107,1.38,0.00,imputed,imputed
+Kazakhstan,KAZ,2012,100,90,1.11,0.00,estimate,estimate
+Kazakhstan,KAZ,2013,136,108,1.26,0.00,imputed,imputed
+Kazakhstan,KAZ,2014,100,100,1.00,0.00,estimate,estimate
+Kazakhstan,KAZ,2015,96,95,1.01,0.00,imputed,imputed
+Kazakhstan,KAZ,2016,111,97,1.14,0.00,estimate,imputed
+Kazakhstan,KAZ,2017,102,97,1.05,0.00,estimate,estimate
+Kazakhstan,KAZ,2018,103,94,1.09,0.00,estimate,imputed
+Kazakhstan,KAZ,2019,103,96,1.07,0.00,imputed,estimate
+Kazakhstan,KAZ,2020,101,96,1.05,0.00,imputed,estimate
+Kazakhstan,KAZ,2021,100,95,1.05,0.00,imputed,estimate
+Kazakhstan,KAZ,2022,99,96,1.03,0.00,imputed,estimate
+Kazakhstan,KAZ,2023,100,96,1.05,0.00,estimate,estimate
+Kazakhstan,KAZ,2024,100,96,1.04,0.00,estimate,estimate
+Kyrgyzstan,KGZ,1992,500,1000,0.50,0.04,estimate,estimate
+Kyrgyzstan,KGZ,1993,520,953,0.55,0.04,imputed,imputed
+Kyrgyzstan,KGZ,1994,543,878,0.62,0.04,imputed,imputed
+Kyrgyzstan,KGZ,1995,599,862,0.69,0.06,imputed,imputed
+Kyrgyzstan,KGZ,1996,600,774,0.77,0.05,estimate,imputed
+Kyrgyzstan,KGZ,1997,500,582,0.86,0.03,estimate,imputed
+Kyrgyzstan,KGZ,1998,700,739,0.95,0.05,estimate,imputed
+Kyrgyzstan,KGZ,1999,800,770,1.04,0.05,estimate,imputed
+Kyrgyzstan,KGZ,2000,1000,880,1.14,0.07,estimate,imputed
+Kyrgyzstan,KGZ,2001,1190,961,1.24,0.08,imputed,imputed
+Kyrgyzstan,KGZ,2002,1500,1200,1.25,0.08,estimate,estimate
+Kyrgyzstan,KGZ,2003,1502,1027,1.46,0.08,imputed,imputed
+Kyrgyzstan,KGZ,2004,1584,998,1.59,0.10,imputed,imputed
+Kyrgyzstan,KGZ,2005,1489,867,1.72,0.08,imputed,imputed
+Kyrgyzstan,KGZ,2006,1501,811,1.85,0.07,imputed,imputed
+Kyrgyzstan,KGZ,2007,1513,761,1.99,0.07,imputed,imputed
+Kyrgyzstan,KGZ,2008,1485,698,2.13,0.06,imputed,imputed
+Kyrgyzstan,KGZ,2009,1517,669,2.27,0.06,imputed,imputed
+Kyrgyzstan,KGZ,2010,1500,600,2.50,0.06,estimate,estimate
+Kyrgyzstan,KGZ,2011,1603,629,2.55,0.05,imputed,imputed
+Kyrgyzstan,KGZ,2012,1700,615,2.76,0.06,estimate,estimate
+Kyrgyzstan,KGZ,2013,1700,607,2.80,0.06,estimate,imputed
+Kyrgyzstan,KGZ,2014,1700,600,2.83,0.06,estimate,estimate
+Kyrgyzstan,KGZ,2015,1688,565,2.99,0.06,imputed,imputed
+Kyrgyzstan,KGZ,2016,1670,591,2.83,0.06,imputed,estimate
+Kyrgyzstan,KGZ,2017,1652,560,2.95,0.05,imputed,imputed
+Kyrgyzstan,KGZ,2018,1636,572,2.86,0.05,imputed,estimate
+Kyrgyzstan,KGZ,2019,1624,554,2.93,0.05,imputed,imputed
+Kyrgyzstan,KGZ,2020,1616,540,2.99,0.04,imputed,imputed
+Kyrgyzstan,KGZ,2021,1677,555,3.02,0.04,imputed,estimate
+Kyrgyzstan,KGZ,2022,1676,550,3.05,0.05,imputed,estimate
+Kyrgyzstan,KGZ,2023,1681,548,3.07,0.05,imputed,estimate
+Kyrgyzstan,KGZ,2024,1687,551,3.06,0.04,imputed,estimate
+Latvia,LVA,2018,0,0,,0.00,official,official
+Latvia,LVA,2019,0,0,,0.00,official,official
+Latvia,LVA,2020,0,0,,0.00,official,official
+Latvia,LVA,2021,0,0,,0.00,official,official
+Latvia,LVA,2022,0,0,,0.00,official,official
+Latvia,LVA,2023,0,0,,0.00,official,official
+Latvia,LVA,2024,0,0,,0.00,official,official
+Lebanon,LBN,1961,2500,1700,1.47,0.33,official,official
+Lebanon,LBN,1962,2800,2400,1.17,0.64,official,official
+Lebanon,LBN,1963,3000,2400,1.25,0.52,official,official
+Lebanon,LBN,1964,1800,1100,1.64,0.28,official,official
+Lebanon,LBN,1965,2400,1880,1.28,0.40,official,official
+Lebanon,LBN,1966,2392,1993,1.20,0.39,official,official
+Lebanon,LBN,1967,5948,850,7.00,0.83,official,estimate
+Lebanon,LBN,1968,4557,515,8.85,0.64,official,official
+Lebanon,LBN,1969,2438,567,4.30,0.43,official,official
+Lebanon,LBN,1970,3521,919,3.83,0.52,official,official
+Lebanon,LBN,1971,3277,960,3.41,0.56,official,official
+Lebanon,LBN,1972,4859,997,4.87,0.69,official,official
+Lebanon,LBN,1973,5181,737,7.03,0.83,official,official
+Lebanon,LBN,1974,5319,910,5.85,0.62,official,official
+Lebanon,LBN,1975,5300,950,5.58,0.70,estimate,estimate
+Lebanon,LBN,1976,5500,1000,5.50,0.59,estimate,estimate
+Lebanon,LBN,1977,6000,1100,5.45,0.74,estimate,estimate
+Lebanon,LBN,1978,6000,1200,5.00,0.66,estimate,estimate
+Lebanon,LBN,1979,6000,1300,4.62,0.72,estimate,estimate
+Lebanon,LBN,1980,6500,1400,4.64,0.71,estimate,estimate
+Lebanon,LBN,1981,6000,1400,4.29,0.49,official,official
+Lebanon,LBN,1982,5600,1400,4.00,0.54,official,official
+Lebanon,LBN,1983,6000,1430,4.20,0.71,estimate,estimate
+Lebanon,LBN,1984,6800,1350,5.04,0.58,estimate,estimate
+Lebanon,LBN,1985,7600,1400,5.43,0.66,estimate,estimate
+Lebanon,LBN,1986,8500,1450,5.86,0.87,estimate,estimate
+Lebanon,LBN,1987,9300,1500,6.20,0.74,estimate,estimate
+Lebanon,LBN,1988,10000,1650,6.06,0.88,estimate,estimate
+Lebanon,LBN,1989,11500,1900,6.05,0.90,estimate,estimate
+Lebanon,LBN,1990,13000,2000,6.50,0.99,estimate,estimate
+Lebanon,LBN,1991,14756,2132,6.92,1.15,official,official
+Lebanon,LBN,1992,9981,2112,4.73,0.76,official,official
+Lebanon,LBN,1993,15500,2800,5.54,1.22,estimate,estimate
+Lebanon,LBN,1994,18000,3000,6.00,1.30,estimate,estimate
+Lebanon,LBN,1995,28000,3800,7.37,2.67,estimate,estimate
+Lebanon,LBN,1996,37385,4291,8.71,2.89,official,official
+Lebanon,LBN,1997,31254,5786,5.40,1.96,official,official
+Lebanon,LBN,1998,32500,6800,4.78,2.48,official,official
+Lebanon,LBN,1999,28600,6500,4.40,1.73,official,official
+Lebanon,LBN,2000,24700,6478,3.81,1.70,official,official
+Lebanon,LBN,2001,23900,6561,3.64,1.54,official,official
+Lebanon,LBN,2002,23000,6424,3.58,1.24,official,official
+Lebanon,LBN,2003,27400,6410,4.27,1.55,official,official
+Lebanon,LBN,2004,27500,6200,4.44,1.71,official,official
+Lebanon,LBN,2005,28300,6300,4.49,1.53,official,official
+Lebanon,LBN,2006,28000,6230,4.49,1.34,official,official
+Lebanon,LBN,2007,29400,6250,4.70,1.28,official,official
+Lebanon,LBN,2008,30000,6300,4.76,1.21,estimate,estimate
+Lebanon,LBN,2009,34300,6600,5.20,1.42,official,official
+Lebanon,LBN,2010,27165,5427,5.01,1.05,imputed,official
+Lebanon,LBN,2011,26485,5454,4.86,0.86,imputed,imputed
+Lebanon,LBN,2012,30100,5936,5.07,1.03,imputed,imputed
+Lebanon,LBN,2013,29656,5790,5.12,1.00,imputed,imputed
+Lebanon,LBN,2014,28754,5354,5.37,1.04,imputed,imputed
+Lebanon,LBN,2015,30977,4109,7.54,1.14,other source,other source
+Lebanon,LBN,2016,25862,4298,6.02,0.90,official,official
+Lebanon,LBN,2017,33532,4797,6.99,1.08,official,other source
+Lebanon,LBN,2018,28811,4583,6.29,0.87,other source,other source
+Lebanon,LBN,2019,15554,4475,3.48,0.43,other source,other source
+Lebanon,LBN,2020,10844,4444,2.44,0.26,other source,other source
+Lebanon,LBN,2021,10136,4564,2.22,0.25,other source,other source
+Lebanon,LBN,2022,10071,4554,2.21,0.28,other source,other source
+Lebanon,LBN,2023,10526,4946,2.13,0.30,other source,other source
+Lebanon,LBN,2024,10300,4900,2.10,0.26,other source,other source
+Libya,LBY,1961,2600,,,0.34,official,
+Libya,LBY,1962,2300,,,0.53,official,
+Libya,LBY,1963,1800,,,0.31,official,
+Libya,LBY,1964,1600,,,0.25,official,
+Libya,LBY,1965,2900,,,0.48,official,
+Libya,LBY,1966,2832,,,0.47,official,
+Libya,LBY,1967,2604,,,0.36,official,
+Libya,LBY,1968,2588,,,0.36,official,
+Libya,LBY,1969,3569,,,0.63,official,
+Libya,LBY,1970,3787,,,0.56,official,
+Libya,LBY,1971,3560,,,0.61,official,
+Libya,LBY,1972,4515,,,0.64,official,
+Libya,LBY,1973,4850,,,0.78,official,
+Libya,LBY,1974,3345,,,0.39,official,
+Libya,LBY,1975,4236,,,0.56,official,
+Libya,LBY,1976,5387,,,0.58,official,
+Libya,LBY,1977,4690,,,0.58,official,
+Libya,LBY,1978,5275,,,0.58,official,
+Libya,LBY,1979,5500,,,0.66,official,
+Libya,LBY,1980,5275,,,0.57,official,
+Libya,LBY,1981,7500,,,0.61,estimate,
+Libya,LBY,1982,12933,,,1.24,official,
+Libya,LBY,1983,14440,,,1.71,official,
+Libya,LBY,1984,10162,,,0.87,official,
+Libya,LBY,1985,15000,30000,0.50,1.31,estimate,estimate
+Libya,LBY,1986,22500,45000,0.50,2.30,estimate,estimate
+Libya,LBY,1987,33070,60000,0.55,2.64,official,estimate
+Libya,LBY,1988,33070,60000,0.55,2.90,official,estimate
+Libya,LBY,1989,33070,60000,0.55,2.60,official,estimate
+Libya,LBY,1990,33070,61960,0.53,2.51,official,estimate
+Libya,LBY,1991,30000,58000,0.52,2.33,estimate,estimate
+Libya,LBY,1992,28913,57246,0.51,2.19,imputed,imputed
+Libya,LBY,1993,28000,56000,0.50,2.20,estimate,estimate
+Libya,LBY,1994,27685,54892,0.50,2.00,imputed,imputed
+Libya,LBY,1995,27000,53000,0.51,2.58,estimate,estimate
+Libya,LBY,1996,26835,53079,0.51,2.08,imputed,imputed
+Libya,LBY,1997,26554,52566,0.51,1.67,imputed,imputed
+Libya,LBY,1998,26211,51952,0.50,2.00,imputed,imputed
+Libya,LBY,1999,26000,52000,0.50,1.57,estimate,estimate
+Libya,LBY,2000,26100,51888,0.50,1.80,estimate,imputed
+Libya,LBY,2001,26500,52679,0.50,1.71,estimate,imputed
+Libya,LBY,2002,25991,51647,0.50,1.41,imputed,imputed
+Libya,LBY,2003,25457,50604,0.50,1.44,imputed,imputed
+Libya,LBY,2004,25000,50000,0.50,1.55,official,official
+Libya,LBY,2005,25500,50500,0.51,1.38,estimate,estimate
+Libya,LBY,2006,26000,51000,0.51,1.25,estimate,estimate
+Libya,LBY,2007,26500,51500,0.51,1.16,estimate,estimate
+Libya,LBY,2008,27000,52000,0.52,1.09,estimate,estimate
+Libya,LBY,2009,29000,52500,0.55,1.20,estimate,estimate
+Libya,LBY,2010,29500,53000,0.56,1.15,estimate,estimate
+Libya,LBY,2011,30000,53000,0.57,0.97,estimate,estimate
+Libya,LBY,2012,32000,55000,0.58,1.10,estimate,estimate
+Libya,LBY,2013,33595,58565,0.57,1.13,imputed,imputed
+Libya,LBY,2014,35134,61692,0.57,1.28,imputed,imputed
+Libya,LBY,2015,34577,60233,0.57,1.28,imputed,imputed
+Libya,LBY,2016,34578,59959,0.58,1.21,imputed,imputed
+Libya,LBY,2017,34616,59754,0.58,1.11,imputed,imputed
+Libya,LBY,2018,37470,63120,0.59,1.13,official,official
+Libya,LBY,2019,38420,64130,0.60,1.07,official,official
+Libya,LBY,2020,34690,58922,0.59,0.83,official,imputed
+Libya,LBY,2021,34600,59920,0.58,0.86,official,official
+Libya,LBY,2022,33989,58297,0.58,0.93,imputed,imputed
+Libya,LBY,2023,36460,61504,0.59,1.03,imputed,imputed
+Libya,LBY,2024,36677,61702,0.59,0.93,imputed,imputed
+Lithuania,LTU,2018,0,0,,0.00,official,official
+Lithuania,LTU,2019,0,0,,0.00,official,official
+Lithuania,LTU,2020,0,0,,0.00,official,official
+Lithuania,LTU,2021,0,0,,0.00,official,official
+Lithuania,LTU,2022,0,0,,0.00,official,official
+Lithuania,LTU,2023,0,0,,0.00,official,official
+Lithuania,LTU,2024,0,0,,0.00,official,official
+Luxembourg,LUX,2018,0,0,,0.00,official,official
+Luxembourg,LUX,2019,0,0,,0.00,official,official
+Luxembourg,LUX,2020,0,0,,0.00,official,official
+Luxembourg,LUX,2021,0,0,,0.00,official,official
+Luxembourg,LUX,2022,0,0,,0.00,official,official
+Luxembourg,LUX,2023,0,0,,0.00,official,official
+Luxembourg,LUX,2024,0,0,,0.00,official,official
+Malta,MLT,2018,0,0,,0.00,official,official
+Malta,MLT,2019,0,0,,0.00,official,official
+Malta,MLT,2020,0,0,,0.00,official,official
+Malta,MLT,2021,0,0,,0.00,official,official
+Malta,MLT,2022,0,0,,0.00,official,official
+Malta,MLT,2023,0,0,,0.00,official,official
+Malta,MLT,2024,0,0,,0.00,official,official
+Mexico,MEX,1961,0,0,,0.00,official,official
+Mexico,MEX,1962,0,0,,0.00,official,official
+Mexico,MEX,1963,0,0,,0.00,official,official
+Mexico,MEX,1964,0,0,,0.00,official,official
+Mexico,MEX,1965,0,0,,0.00,official,official
+Mexico,MEX,1966,0,0,,0.00,official,official
+Mexico,MEX,1967,0,0,,0.00,official,official
+Mexico,MEX,1968,0,0,,0.00,official,official
+Mexico,MEX,1969,0,0,,0.00,official,official
+Mexico,MEX,1970,0,0,,0.00,official,official
+Mexico,MEX,1971,0,0,,0.00,official,official
+Mexico,MEX,1972,0,0,,0.00,official,official
+Mexico,MEX,1973,0,0,,0.00,official,official
+Mexico,MEX,1974,0,0,,0.00,official,official
+Mexico,MEX,1975,0,0,,0.00,official,official
+Mexico,MEX,1976,0,0,,0.00,official,official
+Mexico,MEX,1977,0,0,,0.00,official,official
+Mexico,MEX,1978,0,0,,0.00,official,official
+Mexico,MEX,1979,0,0,,0.00,official,official
+Mexico,MEX,1980,1027,419,2.45,0.11,official,official
+Mexico,MEX,1981,1512,424,3.57,0.12,official,official
+Mexico,MEX,1982,1281,430,2.98,0.12,official,official
+Mexico,MEX,1983,1432,413,3.47,0.17,official,official
+Mexico,MEX,1984,14,22,0.64,0.00,official,official
+Mexico,MEX,1985,49,54,0.91,0.00,official,official
+Mexico,MEX,1986,499,370,1.35,0.05,official,official
+Mexico,MEX,1987,16,21,0.76,0.00,official,official
+Mexico,MEX,1988,416,146,2.85,0.04,official,official
+Mexico,MEX,1989,417,54,7.72,0.03,official,official
+Mexico,MEX,1990,411,59,6.97,0.03,official,official
+Mexico,MEX,1991,119,74,1.61,0.01,official,official
+Mexico,MEX,1992,132,43,3.07,0.01,official,official
+Mexico,MEX,1993,360,125,2.88,0.03,official,official
+Mexico,MEX,1994,103,89,1.16,0.01,official,official
+Mexico,MEX,1995,92,73,1.26,0.01,official,official
+Mexico,MEX,1996,113,63,1.79,0.01,official,official
+Mexico,MEX,1997,109,64,1.70,0.01,official,official
+Mexico,MEX,1998,152,61,2.49,0.01,official,official
+Mexico,MEX,1999,74,61,1.21,0.00,official,official
+Mexico,MEX,2000,97,61,1.59,0.01,official,official
+Mexico,MEX,2001,57,38,1.50,0.00,official,official
+Mexico,MEX,2002,76,38,2.00,0.00,official,official
+Mexico,MEX,2003,82,38,2.16,0.00,official,official
+Mexico,MEX,2004,60,40,1.50,0.00,estimate,estimate
+Mexico,MEX,2005,56,39,1.44,0.00,imputed,imputed
+Mexico,MEX,2006,58,39,1.50,0.00,imputed,imputed
+Mexico,MEX,2007,61,39,1.55,0.00,imputed,imputed
+Mexico,MEX,2008,60,39,1.51,0.00,imputed,imputed
+Mexico,MEX,2009,59,40,1.48,0.00,imputed,imputed
+Mexico,MEX,2010,58,40,1.45,0.00,imputed,imputed
+Mexico,MEX,2011,57,40,1.41,0.00,imputed,imputed
+Mexico,MEX,2012,56,40,1.41,0.00,imputed,imputed
+Mexico,MEX,2013,55,39,1.41,0.00,imputed,imputed
+Mexico,MEX,2014,47,33,1.42,0.00,imputed,imputed
+Mexico,MEX,2015,46,32,1.43,0.00,imputed,imputed
+Mexico,MEX,2016,49,35,1.42,0.00,estimate,estimate
+Mexico,MEX,2017,47,33,1.43,0.00,estimate,estimate
+Mexico,MEX,2018,47,33,1.43,0.00,estimate,estimate
+Mexico,MEX,2019,48,34,1.43,0.00,estimate,estimate
+Mexico,MEX,2020,48,33,1.43,0.00,estimate,estimate
+Mexico,MEX,2021,48,33,1.43,0.00,estimate,estimate
+Mexico,MEX,2022,48,33,1.43,0.00,estimate,estimate
+Mexico,MEX,2023,48,33,1.43,0.00,estimate,estimate
+Mexico,MEX,2024,48,33,1.43,0.00,estimate,estimate
+Morocco,MAR,1961,8000,0,,1.06,official,official
+Morocco,MAR,1962,17000,0,,3.89,official,official
+Morocco,MAR,1963,19000,0,,3.29,official,official
+Morocco,MAR,1964,16000,0,,2.53,official,official
+Morocco,MAR,1965,13000,0,,2.15,official,official
+Morocco,MAR,1966,15000,0,,2.47,official,official
+Morocco,MAR,1967,16000,0,,2.22,official,official
+Morocco,MAR,1968,11100,0,,1.56,other source,official
+Morocco,MAR,1969,9500,0,,1.68,other source,official
+Morocco,MAR,1970,9500,0,,1.40,other source,official
+Morocco,MAR,1971,8000,0,,1.38,other source,official
+Morocco,MAR,1972,11000,0,,1.57,other source,official
+Morocco,MAR,1973,13000,0,,2.09,other source,official
+Morocco,MAR,1974,13000,0,,1.52,estimate,official
+Morocco,MAR,1975,15000,0,,1.99,estimate,official
+Morocco,MAR,1976,16000,0,,1.72,estimate,official
+Morocco,MAR,1977,18000,0,,2.22,estimate,official
+Morocco,MAR,1978,20000,0,,2.21,estimate,official
+Morocco,MAR,1979,25000,0,,3.00,estimate,official
+Morocco,MAR,1980,30000,70000,0.43,3.26,estimate,estimate
+Morocco,MAR,1981,59500,89000,0.67,4.83,official,official
+Morocco,MAR,1982,57000,90000,0.63,5.45,official,official
+Morocco,MAR,1983,15250,91300,0.17,1.80,official,official
+Morocco,MAR,1984,37900,92100,0.41,3.25,official,official
+Morocco,MAR,1985,30500,94000,0.32,2.66,official,official
+Morocco,MAR,1986,35250,94800,0.37,3.61,official,official
+Morocco,MAR,1987,31400,95300,0.33,2.51,official,official
+Morocco,MAR,1988,37000,103600,0.36,3.24,official,official
+Morocco,MAR,1989,55600,103900,0.54,4.37,official,official
+Morocco,MAR,1990,57700,107000,0.54,4.39,official,official
+Morocco,MAR,1991,70000,111000,0.63,5.44,official,official
+Morocco,MAR,1992,55000,117000,0.47,4.17,official,official
+Morocco,MAR,1993,47000,117000,0.40,3.69,official,official
+Morocco,MAR,1994,30700,125000,0.25,2.22,official,official
+Morocco,MAR,1995,45700,128000,0.36,4.36,official,official
+Morocco,MAR,1996,33600,132300,0.25,2.60,official,official
+Morocco,MAR,1997,52700,137100,0.38,3.31,official,official
+Morocco,MAR,1998,52700,137000,0.38,4.02,official,official
+Morocco,MAR,1999,81304,139012,0.58,4.91,official,official
+Morocco,MAR,2000,65044,138000,0.47,4.48,official,official
+Morocco,MAR,2001,81820,137800,0.59,5.27,official,official
+Morocco,MAR,2002,82400,134141,0.61,4.45,official,official
+Morocco,MAR,2003,70808,131470,0.54,3.99,official,official
+Morocco,MAR,2004,60200,134500,0.45,3.74,official,official
+Morocco,MAR,2005,70629,141550,0.50,3.82,official,official
+Morocco,MAR,2006,83000,143000,0.58,3.98,official,official
+Morocco,MAR,2007,81437,145087,0.56,3.56,official,official
+Morocco,MAR,2008,86902,144228,0.60,3.51,official,official
+Morocco,MAR,2009,114700,136200,0.84,4.75,official,official
+Morocco,MAR,2010,87104,142018,0.61,3.38,official,official
+Morocco,MAR,2011,96231,146325,0.66,3.11,official,official
+Morocco,MAR,2012,99067,151109,0.66,3.40,official,official
+Morocco,MAR,2013,93310,155545,0.60,3.15,official,official
+Morocco,MAR,2014,101026,159100,0.64,3.67,official,official
+Morocco,MAR,2015,97723,160018,0.61,3.61,official,official
+Morocco,MAR,2016,112681,165817,0.68,3.93,official,official
+Morocco,MAR,2017,116923,170864,0.68,3.75,official,official
+Morocco,MAR,2018,117270,186255,0.63,3.52,official,official
+Morocco,MAR,2019,102185,190612,0.54,2.86,official,official
+Morocco,MAR,2020,134436,209233,0.64,3.22,official,official
+Morocco,MAR,2021,169255,219013,0.77,4.20,official,official
+Morocco,MAR,2022,175763,226213,0.78,4.83,official,official
+Morocco,MAR,2023,146459,231997,0.63,4.13,official,official
+Morocco,MAR,2024,163616,246275,0.66,4.14,official,official
+Nepal,NPL,1998,11,11,1.00,0.00,official,official
+Nepal,NPL,1999,15,15,1.00,0.00,estimate,estimate
+Nepal,NPL,2000,20,20,1.00,0.00,estimate,estimate
+Nepal,NPL,2001,11,11,1.00,0.00,official,official
+Nepal,NPL,2002,11,11,1.00,0.00,official,official
+Nepal,NPL,2003,11,11,1.00,0.00,official,official
+Nepal,NPL,2004,11,11,1.00,0.00,official,official
+Nepal,NPL,2005,11,11,1.00,0.00,official,official
+Nepal,NPL,2006,11,11,1.00,0.00,official,official
+Nepal,NPL,2007,11,11,1.00,0.00,official,official
+Nepal,NPL,2008,11,11,1.00,0.00,official,official
+Nepal,NPL,2009,9,11,0.82,0.00,official,official
+Nepal,NPL,2010,8,11,0.73,0.00,official,official
+Nepal,NPL,2011,9,18,0.50,0.00,official,official
+Nepal,NPL,2012,9,23,0.39,0.00,imputed,imputed
+Nepal,NPL,2013,9,13,0.69,0.00,imputed,imputed
+Nepal,NPL,2014,9,13,0.67,0.00,imputed,imputed
+Nepal,NPL,2015,9,17,0.52,0.00,imputed,imputed
+Nepal,NPL,2016,9,14,0.60,0.00,imputed,estimate
+Nepal,NPL,2017,8,14,0.58,0.00,imputed,imputed
+Nepal,NPL,2018,8,15,0.54,0.00,imputed,imputed
+Nepal,NPL,2019,8,15,0.54,0.00,imputed,estimate
+Nepal,NPL,2020,8,15,0.53,0.00,imputed,imputed
+Nepal,NPL,2021,8,15,0.51,0.00,imputed,imputed
+Nepal,NPL,2022,8,16,0.51,0.00,imputed,imputed
+Nepal,NPL,2023,8,16,0.50,0.00,imputed,imputed
+Nepal,NPL,2024,8,16,0.49,0.00,imputed,imputed
+Netherlands (Kingdom of the),NLD,2018,0,0,,0.00,official,official
+Netherlands (Kingdom of the),NLD,2019,0,0,,0.00,official,official
+Netherlands (Kingdom of the),NLD,2020,0,0,,0.00,official,official
+Netherlands (Kingdom of the),NLD,2021,0,0,,0.00,official,official
+Netherlands (Kingdom of the),NLD,2022,0,0,,0.00,official,official
+Netherlands (Kingdom of the),NLD,2023,0,0,,0.00,official,official
+Netherlands (Kingdom of the),NLD,2024,0,0,,0.00,official,official
+North Macedonia,MKD,1992,639,607,1.05,0.05,official,official
+North Macedonia,MKD,1993,650,514,1.26,0.05,official,official
+North Macedonia,MKD,1994,690,484,1.43,0.05,official,official
+North Macedonia,MKD,1995,384,430,0.89,0.04,official,estimate
+North Macedonia,MKD,1996,850,400,2.12,0.07,estimate,estimate
+North Macedonia,MKD,1997,903,371,2.43,0.06,official,official
+North Macedonia,MKD,1998,460,348,1.32,0.04,official,official
+North Macedonia,MKD,1999,716,447,1.60,0.04,imputed,imputed
+North Macedonia,MKD,2000,802,450,1.78,0.06,official,estimate
+North Macedonia,MKD,2001,400,220,1.82,0.03,official,estimate
+North Macedonia,MKD,2002,208,120,1.73,0.01,official,estimate
+North Macedonia,MKD,2003,1478,800,1.85,0.08,official,estimate
+North Macedonia,MKD,2004,1175,731,1.61,0.07,official,imputed
+North Macedonia,MKD,2005,511,400,1.28,0.03,official,estimate
+North Macedonia,MKD,2006,685,500,1.37,0.03,official,estimate
+North Macedonia,MKD,2007,1376,933,1.47,0.06,official,imputed
+North Macedonia,MKD,2008,622,401,1.55,0.03,official,imputed
+North Macedonia,MKD,2009,819,538,1.52,0.03,official,imputed
+North Macedonia,MKD,2010,1006,665,1.51,0.04,official,imputed
+North Macedonia,MKD,2011,899,597,1.51,0.03,official,imputed
+North Macedonia,MKD,2012,857,573,1.50,0.03,official,imputed
+North Macedonia,MKD,2013,756,508,1.49,0.03,official,imputed
+North Macedonia,MKD,2014,520,344,1.51,0.02,official,imputed
+North Macedonia,MKD,2015,906,589,1.54,0.03,official,imputed
+North Macedonia,MKD,2016,672,436,1.54,0.02,official,imputed
+North Macedonia,MKD,2017,533,344,1.55,0.02,official,imputed
+North Macedonia,MKD,2018,574,369,1.55,0.02,official,imputed
+North Macedonia,MKD,2019,568,364,1.56,0.02,official,imputed
+North Macedonia,MKD,2020,801,512,1.56,0.02,official,imputed
+North Macedonia,MKD,2021,633,404,1.57,0.02,official,imputed
+North Macedonia,MKD,2022,801,511,1.57,0.02,official,imputed
+North Macedonia,MKD,2023,411,262,1.57,0.01,official,imputed
+North Macedonia,MKD,2024,703,448,1.57,0.02,official,imputed
+Pakistan,PAK,1961,9000,3200,2.81,1.19,estimate,estimate
+Pakistan,PAK,1962,9500,3400,2.79,2.18,estimate,estimate
+Pakistan,PAK,1963,10000,3600,2.78,1.73,estimate,estimate
+Pakistan,PAK,1964,10500,3800,2.76,1.66,estimate,estimate
+Pakistan,PAK,1965,11000,4000,2.75,1.82,estimate,estimate
+Pakistan,PAK,1966,11500,4100,2.80,1.90,estimate,estimate
+Pakistan,PAK,1967,12000,4200,2.86,1.67,estimate,estimate
+Pakistan,PAK,1968,12500,4400,2.84,1.76,estimate,estimate
+Pakistan,PAK,1969,13000,4600,2.83,2.29,estimate,estimate
+Pakistan,PAK,1970,14000,4800,2.92,2.07,estimate,estimate
+Pakistan,PAK,1971,15000,5000,3.00,2.58,estimate,estimate
+Pakistan,PAK,1972,15400,5200,2.96,2.20,official,official
+Pakistan,PAK,1973,19000,5400,3.52,3.06,estimate,official
+Pakistan,PAK,1974,27100,5800,4.67,3.17,official,official
+Pakistan,PAK,1975,22100,5900,3.75,2.94,official,official
+Pakistan,PAK,1976,22200,6100,3.64,2.39,official,official
+Pakistan,PAK,1977,24200,6200,3.90,2.98,official,official
+Pakistan,PAK,1978,22300,6300,3.54,2.47,official,official
+Pakistan,PAK,1979,23000,6300,3.65,2.76,official,official
+Pakistan,PAK,1980,23600,6400,3.69,2.57,official,official
+Pakistan,PAK,1981,21170,6408,3.30,1.72,official,official
+Pakistan,PAK,1982,23293,6459,3.61,2.23,official,official
+Pakistan,PAK,1983,27073,6526,4.15,3.20,official,official
+Pakistan,PAK,1984,28000,6700,4.18,2.40,official,official
+Pakistan,PAK,1985,28500,6900,4.13,2.49,official,official
+Pakistan,PAK,1986,29200,7000,4.17,2.99,official,official
+Pakistan,PAK,1987,29300,7200,4.07,2.34,official,official
+Pakistan,PAK,1988,29800,7300,4.08,2.61,official,official
+Pakistan,PAK,1989,30100,7500,4.01,2.36,official,official
+Pakistan,PAK,1990,30900,7500,4.12,2.35,official,official
+Pakistan,PAK,1991,32400,7552,4.29,2.52,official,official
+Pakistan,PAK,1992,38304,8623,4.44,2.91,official,official
+Pakistan,PAK,1993,40043,9087,4.41,3.14,official,official
+Pakistan,PAK,1994,45193,10258,4.41,3.26,official,official
+Pakistan,PAK,1995,48996,10320,4.75,4.68,official,official
+Pakistan,PAK,1996,49356,10454,4.72,3.82,official,official
+Pakistan,PAK,1997,49000,10600,4.62,3.08,official,official
+Pakistan,PAK,1998,49120,10666,4.61,3.75,official,official
+Pakistan,PAK,1999,50015,10771,4.64,3.02,official,official
+Pakistan,PAK,2000,32336,10732,3.01,2.23,official,official
+Pakistan,PAK,2001,33236,10984,3.03,2.14,official,official
+Pakistan,PAK,2002,26414,9560,2.76,1.43,official,official
+Pakistan,PAK,2003,23688,9231,2.57,1.34,official,official
+Pakistan,PAK,2004,23924,10120,2.36,1.49,official,official
+Pakistan,PAK,2005,23129,10277,2.25,1.25,official,official
+Pakistan,PAK,2006,23344,10362,2.25,1.12,official,official
+Pakistan,PAK,2007,23382,10817,2.16,1.02,official,official
+Pakistan,PAK,2008,26614,11060,2.41,1.08,official,official
+Pakistan,PAK,2009,26400,11000,2.40,1.09,official,official
+Pakistan,PAK,2010,21935,10939,2.01,0.85,official,official
+Pakistan,PAK,2011,21465,10790,1.99,0.69,official,official
+Pakistan,PAK,2012,21440,10809,1.98,0.73,official,official
+Pakistan,PAK,2013,22330,10574,2.11,0.75,official,official
+Pakistan,PAK,2014,21649,10652,2.03,0.79,official,official
+Pakistan,PAK,2015,21881,10624,2.06,0.81,official,official
+Pakistan,PAK,2016,21451,10465,2.05,0.75,official,official
+Pakistan,PAK,2017,21747,10268,2.12,0.70,official,official
+Pakistan,PAK,2018,19994,9602,2.08,0.60,official,official
+Pakistan,PAK,2019,20027,9010,2.22,0.56,official,official
+Pakistan,PAK,2020,21094,8791,2.40,0.51,official,official
+Pakistan,PAK,2021,18570,8358,2.22,0.46,official,official
+Pakistan,PAK,2022,18106,7802,2.32,0.50,official,official
+Pakistan,PAK,2023,17345,7809,2.22,0.49,official,official
+Pakistan,PAK,2024,16757,7821,2.14,0.42,imputed,imputed
+Palestine,PSE,1994,4750,9146,0.52,0.34,official,official
+Palestine,PSE,1995,11858,8901,1.33,1.13,official,official
+Palestine,PSE,1996,8428,8753,0.96,0.65,official,official
+Palestine,PSE,1997,6508,8101,0.80,0.41,official,official
+Palestine,PSE,1998,5087,6908,0.74,0.39,official,official
+Palestine,PSE,1999,3429,5026,0.68,0.21,official,official
+Palestine,PSE,2000,4391,6594,0.67,0.30,official,official
+Palestine,PSE,2001,4355,6567,0.66,0.28,official,official
+Palestine,PSE,2002,4832,6306,0.77,0.26,official,official
+Palestine,PSE,2003,4477,5820,0.77,0.25,official,official
+Palestine,PSE,2004,5979,4682,1.28,0.37,official,official
+Palestine,PSE,2005,5489,4264,1.29,0.30,official,official
+Palestine,PSE,2006,4862,4187,1.16,0.23,official,official
+Palestine,PSE,2007,5257,5025,1.05,0.23,official,official
+Palestine,PSE,2008,6233,4431,1.41,0.25,official,official
+Palestine,PSE,2009,4442,3359,1.32,0.18,imputed,imputed
+Palestine,PSE,2010,1731,1324,1.31,0.07,imputed,official
+Palestine,PSE,2011,3964,2894,1.37,0.13,imputed,imputed
+Palestine,PSE,2012,4277,3011,1.42,0.15,imputed,imputed
+Palestine,PSE,2013,4462,3034,1.47,0.15,imputed,imputed
+Palestine,PSE,2014,4049,2743,1.48,0.15,imputed,imputed
+Palestine,PSE,2015,4012,2620,1.53,0.15,imputed,imputed
+Palestine,PSE,2016,4174,2799,1.49,0.15,estimate,estimate
+Palestine,PSE,2017,3896,2720,1.43,0.13,imputed,estimate
+Palestine,PSE,2018,3500,2266,1.54,0.11,imputed,imputed
+Palestine,PSE,2019,3671,1803,2.04,0.10,imputed,imputed
+Palestine,PSE,2020,3633,1369,2.65,0.09,imputed,imputed
+Palestine,PSE,2021,3378,853,3.96,0.08,official,official
+Palestine,PSE,2022,3466,857,4.04,0.10,imputed,imputed
+Poland,POL,2018,0,0,,0.00,official,official
+Poland,POL,2019,0,0,,0.00,official,official
+Poland,POL,2020,0,0,,0.00,official,official
+Poland,POL,2021,0,0,,0.00,official,official
+Poland,POL,2022,0,0,,0.00,official,official
+Poland,POL,2023,0,0,,0.00,official,official
+Poland,POL,2024,0,0,,0.00,official,official
+Portugal,PRT,1961,16000,37000,0.43,2.11,official,estimate
+Portugal,PRT,1962,18000,38000,0.47,4.12,official,estimate
+Portugal,PRT,1963,12000,36000,0.33,2.08,official,estimate
+Portugal,PRT,1964,13000,36000,0.36,2.06,official,estimate
+Portugal,PRT,1965,14000,38000,0.37,2.31,official,estimate
+Portugal,PRT,1966,6000,38000,0.16,0.99,official,estimate
+Portugal,PRT,1967,19000,38000,0.50,2.64,official,estimate
+Portugal,PRT,1968,17400,38750,0.45,2.45,official,official
+Portugal,PRT,1969,8720,38860,0.22,1.54,official,official
+Portugal,PRT,1970,19910,39020,0.51,2.94,official,official
+Portugal,PRT,1971,23980,39170,0.61,4.13,official,official
+Portugal,PRT,1972,22480,39330,0.57,3.21,official,official
+Portugal,PRT,1973,24230,39570,0.61,3.90,official,official
+Portugal,PRT,1974,18214,39842,0.46,2.13,official,official
+Portugal,PRT,1975,11465,40126,0.29,1.52,official,official
+Portugal,PRT,1976,19146,40331,0.47,2.06,official,official
+Portugal,PRT,1977,11577,40518,0.29,1.43,official,official
+Portugal,PRT,1978,17829,40640,0.44,1.97,official,official
+Portugal,PRT,1979,4000,40816,0.10,0.48,official,official
+Portugal,PRT,1980,6500,40852,0.16,0.71,official,official
+Portugal,PRT,1981,8200,40937,0.20,0.67,official,official
+Portugal,PRT,1982,18000,41039,0.44,1.72,official,official
+Portugal,PRT,1983,21447,41139,0.52,2.53,official,official
+Portugal,PRT,1984,17158,41210,0.42,1.47,official,official
+Portugal,PRT,1985,16300,41314,0.39,1.42,official,official
+Portugal,PRT,1986,14450,41445,0.35,1.48,official,official
+Portugal,PRT,1987,17000,41610,0.41,1.36,official,official
+Portugal,PRT,1988,9000,41960,0.21,0.79,official,official
+Portugal,PRT,1989,21960,41980,0.52,1.72,official,official
+Portugal,PRT,1990,18190,42300,0.43,1.38,official,official
+Portugal,PRT,1991,52728,42390,1.24,4.10,official,official
+Portugal,PRT,1992,45940,42600,1.08,3.49,official,official
+Portugal,PRT,1993,43975,41893,1.05,3.45,official,official
+Portugal,PRT,1994,26433,41953,0.63,1.91,official,official
+Portugal,PRT,1995,23552,41512,0.57,2.25,official,official
+Portugal,PRT,1996,29232,41244,0.71,2.26,official,official
+Portugal,PRT,1997,40363,40862,0.99,2.53,official,official
+Portugal,PRT,1998,24796,40826,0.61,1.89,official,official
+Portugal,PRT,1999,22567,38874,0.58,1.36,official,official
+Portugal,PRT,2000,16737,37923,0.44,1.15,official,official
+Portugal,PRT,2001,14272,36896,0.39,0.92,official,official
+Portugal,PRT,2002,17764,35723,0.50,0.96,official,official
+Portugal,PRT,2003,13817,34711,0.40,0.78,official,official
+Portugal,PRT,2004,12135,34235,0.35,0.75,official,official
+Portugal,PRT,2005,11740,33762,0.35,0.64,official,official
+Portugal,PRT,2006,10357,33158,0.31,0.50,official,official
+Portugal,PRT,2007,9164,30048,0.30,0.40,official,official
+Portugal,PRT,2008,7367,28535,0.26,0.30,official,official
+Portugal,PRT,2009,9145,26839,0.34,0.38,official,official
+Portugal,PRT,2010,7012,26842,0.26,0.27,official,official
+Portugal,PRT,2011,7680,26877,0.29,0.25,official,official
+Portugal,PRT,2012,7178,27191,0.26,0.25,official,official
+Portugal,PRT,2013,4446,28480,0.16,0.15,official,official
+Portugal,PRT,2014,9033,28871,0.31,0.33,official,official
+Portugal,PRT,2015,10090,30150,0.33,0.37,official,official
+Portugal,PRT,2016,8713,31464,0.28,0.30,official,official
+Portugal,PRT,2017,23140,34002,0.68,0.74,official,official
+Portugal,PRT,2018,21640,39640,0.55,0.65,official,official
+Portugal,PRT,2019,32300,49350,0.65,0.90,official,official
+Portugal,PRT,2020,31610,52340,0.60,0.76,official,official
+Portugal,PRT,2021,41450,58400,0.71,1.03,official,official
+Portugal,PRT,2022,46220,63880,0.72,1.27,official,official
+Portugal,PRT,2023,69510,71690,0.97,1.96,official,official
+Portugal,PRT,2024,90760,73770,1.23,2.30,official,official
+Qatar,QAT,2021,37,9,4.11,0.00,official,official
+Qatar,QAT,2022,71,19,3.74,0.00,official,official
+Qatar,QAT,2023,118,30,3.93,0.00,official,official
+Qatar,QAT,2024,181,46,3.96,0.00,imputed,imputed
+Republic of Moldova,MDA,1992,650,300,2.17,0.05,estimate,estimate
+Republic of Moldova,MDA,1993,650,300,2.17,0.05,estimate,estimate
+Republic of Moldova,MDA,1994,650,300,2.17,0.05,estimate,estimate
+Republic of Moldova,MDA,1995,650,300,2.17,0.06,estimate,estimate
+Republic of Moldova,MDA,1996,650,300,2.17,0.05,estimate,estimate
+Republic of Moldova,MDA,1997,650,300,2.17,0.04,estimate,estimate
+Republic of Moldova,MDA,1998,650,300,2.17,0.05,estimate,estimate
+Republic of Moldova,MDA,1999,500,300,1.67,0.03,estimate,estimate
+Republic of Moldova,MDA,2000,500,300,1.67,0.03,estimate,estimate
+Republic of Moldova,MDA,2001,500,300,1.67,0.03,estimate,estimate
+Republic of Moldova,MDA,2002,500,300,1.67,0.03,estimate,estimate
+Republic of Moldova,MDA,2003,500,300,1.67,0.03,estimate,estimate
+Republic of Moldova,MDA,2004,500,300,1.67,0.03,estimate,estimate
+Republic of Moldova,MDA,2005,500,300,1.67,0.03,estimate,estimate
+Republic of Moldova,MDA,2006,500,300,1.67,0.02,estimate,estimate
+Republic of Moldova,MDA,2007,500,300,1.67,0.02,estimate,estimate
+Republic of Moldova,MDA,2008,500,300,1.67,0.02,estimate,estimate
+Republic of Moldova,MDA,2009,500,300,1.67,0.02,other source,estimate
+Republic of Moldova,MDA,2010,500,500,1.00,0.02,other source,estimate
+Republic of Moldova,MDA,2011,600,300,2.00,0.02,estimate,estimate
+Republic of Moldova,MDA,2012,600,300,2.00,0.02,estimate,estimate
+Republic of Moldova,MDA,2013,700,350,2.00,0.02,estimate,estimate
+Republic of Moldova,MDA,2014,700,350,2.00,0.03,estimate,estimate
+Republic of Moldova,MDA,2015,697,373,1.87,0.03,imputed,imputed
+Republic of Moldova,MDA,2016,685,370,1.85,0.02,imputed,imputed
+Republic of Moldova,MDA,2017,671,360,1.86,0.02,imputed,imputed
+Republic of Moldova,MDA,2018,657,352,1.87,0.02,imputed,imputed
+Republic of Moldova,MDA,2019,639,343,1.86,0.02,imputed,imputed
+Republic of Moldova,MDA,2020,656,352,1.86,0.02,estimate,estimate
+Republic of Moldova,MDA,2021,651,349,1.87,0.02,estimate,estimate
+Republic of Moldova,MDA,2022,649,348,1.86,0.02,estimate,estimate
+Republic of Moldova,MDA,2023,652,350,1.86,0.02,estimate,estimate
+Republic of Moldova,MDA,2024,650,349,1.86,0.02,estimate,estimate
+Romania,ROU,2018,0,0,,0.00,official,official
+Romania,ROU,2019,0,0,,0.00,official,official
+Romania,ROU,2020,0,0,,0.00,official,official
+Romania,ROU,2021,0,0,,0.00,official,official
+Romania,ROU,2022,0,0,,0.00,official,official
+Romania,ROU,2023,0,0,,0.00,official,official
+Romania,ROU,2024,0,0,,0.00,official,official
+Saudi Arabia,SAU,2020,105,66,1.59,0.00,official,official
+Saudi Arabia,SAU,2021,112,73,1.53,0.00,imputed,imputed
+Saudi Arabia,SAU,2022,118,79,1.49,0.00,official,official
+Saudi Arabia,SAU,2023,120,78,1.54,0.00,official,official
+Saudi Arabia,SAU,2024,123,79,1.55,0.00,imputed,imputed
+Slovakia,SVK,2018,0,0,,0.00,official,official
+Slovakia,SVK,2019,0,0,,0.00,official,official
+Slovenia,SVN,1992,37,35,1.06,0.00,official,estimate
+Slovenia,SVN,1993,66,25,2.64,0.01,official,estimate
+Slovenia,SVN,1994,23,25,0.92,0.00,official,estimate
+Slovenia,SVN,1995,15,25,0.60,0.00,official,estimate
+Slovenia,SVN,1996,18,25,0.72,0.00,official,estimate
+Slovenia,SVN,1997,0,0,,0.00,estimate,estimate
+Slovenia,SVN,1998,0,0,,0.00,estimate,estimate
+Slovenia,SVN,1999,0,0,,0.00,estimate,estimate
+Slovenia,SVN,2000,0,0,,0.00,estimate,estimate
+Slovenia,SVN,2001,0,0,,0.00,estimate,estimate
+Slovenia,SVN,2002,1,1,0.86,0.00,imputed,imputed
+Slovenia,SVN,2003,1,2,0.84,0.00,imputed,imputed
+Slovenia,SVN,2004,1,2,0.83,0.00,imputed,imputed
+Slovenia,SVN,2005,1,2,0.81,0.00,imputed,imputed
+Slovenia,SVN,2006,1,2,0.79,0.00,imputed,imputed
+Slovenia,SVN,2007,1,1,0.78,0.00,imputed,imputed
+Slovenia,SVN,2008,1,1,0.76,0.00,imputed,imputed
+Slovenia,SVN,2009,1,1,0.74,0.00,imputed,imputed
+Slovenia,SVN,2010,1,1,0.73,0.00,imputed,imputed
+Slovenia,SVN,2011,1,1,0.71,0.00,imputed,imputed
+Slovenia,SVN,2012,1,1,0.71,0.00,imputed,imputed
+Slovenia,SVN,2013,1,1,0.71,0.00,imputed,imputed
+Slovenia,SVN,2014,1,1,0.63,0.00,imputed,imputed
+Slovenia,SVN,2015,1,1,0.57,0.00,imputed,imputed
+Slovenia,SVN,2016,1,2,0.55,0.00,imputed,imputed
+Slovenia,SVN,2017,1,2,0.55,0.00,imputed,imputed
+Slovenia,SVN,2018,0,10,0.00,0.00,official,official
+Slovenia,SVN,2019,0,0,,0.00,official,official
+Slovenia,SVN,2020,10,10,1.00,0.00,official,official
+Slovenia,SVN,2021,10,10,1.00,0.00,official,official
+Slovenia,SVN,2022,10,20,0.50,0.00,official,official
+Slovenia,SVN,2023,0,20,0.00,0.00,official,official
+Slovenia,SVN,2024,10,20,0.50,0.00,official,official
+Spain,ESP,1961,204000,203600,1.00,26.96,official,official
+Spain,ESP,1962,130000,206600,0.63,29.78,official,official
+Spain,ESP,1963,152000,208900,0.73,26.32,official,official
+Spain,ESP,1964,152000,217000,0.70,24.07,official,official
+Spain,ESP,1965,153000,215300,0.71,25.29,official,official
+Spain,ESP,1966,155000,210700,0.74,25.56,official,official
+Spain,ESP,1967,211700,209700,1.01,29.43,official,official
+Spain,ESP,1968,152500,222800,0.68,21.49,official,official
+Spain,ESP,1969,108800,217200,0.50,19.20,official,official
+Spain,ESP,1970,165800,267700,0.62,24.50,official,official
+Spain,ESP,1971,140600,262500,0.54,24.22,official,official
+Spain,ESP,1972,234100,331900,0.71,33.44,official,official
+Spain,ESP,1973,216400,382900,0.57,34.83,official,official
+Spain,ESP,1974,318900,420000,0.76,37.27,official,official
+Spain,ESP,1975,255300,434800,0.59,33.93,official,official
+Spain,ESP,1976,316600,450000,0.70,34.04,official,official
+Spain,ESP,1977,155200,461200,0.34,19.11,official,official
+Spain,ESP,1978,306700,482800,0.64,33.91,official,official
+Spain,ESP,1979,197500,507560,0.39,23.69,official,official
+Spain,ESP,1980,225300,515600,0.44,24.50,official,official
+Spain,ESP,1981,307300,519500,0.59,24.96,official,official
+Spain,ESP,1982,315300,524300,0.60,30.15,official,official
+Spain,ESP,1983,165800,526550,0.31,19.58,official,official
+Spain,ESP,1984,236093,531424,0.44,20.25,official,official
+Spain,ESP,1985,287200,556200,0.52,25.07,official,other source
+Spain,ESP,1986,221400,559400,0.40,22.67,official,other source
+Spain,ESP,1987,250000,569400,0.44,19.97,official,other source
+Spain,ESP,1988,169700,561200,0.30,14.87,official,official
+Spain,ESP,1989,324500,581800,0.56,25.48,official,official
+Spain,ESP,1990,250200,584100,0.43,19.02,official,official
+Spain,ESP,1991,257800,595000,0.43,20.03,official,official
+Spain,ESP,1992,281900,580200,0.49,21.39,official,official
+Spain,ESP,1993,280035,594600,0.47,21.96,official,official
+Spain,ESP,1994,238200,596100,0.40,17.21,official,official
+Spain,ESP,1995,158900,602900,0.26,15.17,official,official
+Spain,ESP,1996,242300,604400,0.40,18.75,official,official
+Spain,ESP,1997,388851,629100,0.62,24.41,official,official
+Spain,ESP,1998,220439,630100,0.35,16.82,official,official
+Spain,ESP,1999,279100,624300,0.45,16.84,official,official
+Spain,ESP,2000,225217,670534,0.34,15.51,official,official
+Spain,ESP,2001,254600,658800,0.39,16.40,official,official
+Spain,ESP,2002,279396,648997,0.43,15.11,official,official
+Spain,ESP,2003,214448,641688,0.33,12.10,official,official
+Spain,ESP,2004,86622,622577,0.14,5.38,official,official
+Spain,ESP,2005,217869,625483,0.35,11.79,official,official
+Spain,ESP,2006,312702,578717,0.54,15.00,official,official
+Spain,ESP,2007,187656,563770,0.33,8.19,official,official
+Spain,ESP,2008,180103,566869,0.32,7.28,official,official
+Spain,ESP,2009,270686,562616,0.48,11.20,official,official
+Spain,ESP,2010,222518,546789,0.41,8.64,official,official
+Spain,ESP,2011,208800,536312,0.39,6.75,official,official
+Spain,ESP,2012,211700,529500,0.40,7.26,official,official
+Spain,ESP,2013,149000,534100,0.28,5.03,official,official
+Spain,ESP,2014,195704,527058,0.37,7.10,official,official
+Spain,ESP,2015,211084,548604,0.38,7.79,official,official
+Spain,ESP,2016,199167,583673,0.34,6.94,official,official
+Spain,ESP,2017,255503,633562,0.40,8.20,official,official
+Spain,ESP,2018,339030,657770,0.52,10.19,official,official
+Spain,ESP,2019,340420,687230,0.50,9.52,official,official
+Spain,ESP,2020,416950,718540,0.58,10.00,official,official
+Spain,ESP,2021,365210,744470,0.49,9.06,official,official
+Spain,ESP,2022,245990,761660,0.32,6.77,official,official
+Spain,ESP,2023,297660,765540,0.39,8.40,official,official
+Spain,ESP,2024,369700,766070,0.48,9.36,official,official
+Sweden,SWE,2018,0,0,,0.00,official,official
+Sweden,SWE,2019,0,0,,0.00,official,official
+Sweden,SWE,2020,0,0,,0.00,official,official
+Sweden,SWE,2021,0,0,,0.00,official,official
+Sweden,SWE,2022,0,0,,0.00,official,official
+Sweden,SWE,2023,0,0,,0.00,official,official
+Sweden,SWE,2024,0,0,,0.00,official,official
+Syrian Arab Republic,SYR,1961,1700,2300,0.74,0.22,official,estimate
+Syrian Arab Republic,SYR,1962,2400,2500,0.96,0.55,official,estimate
+Syrian Arab Republic,SYR,1963,2000,2500,0.80,0.35,official,estimate
+Syrian Arab Republic,SYR,1964,2100,2500,0.84,0.33,official,estimate
+Syrian Arab Republic,SYR,1965,1200,2539,0.47,0.20,official,official
+Syrian Arab Republic,SYR,1966,3800,2582,1.47,0.63,official,official
+Syrian Arab Republic,SYR,1967,2500,2977,0.84,0.35,official,official
+Syrian Arab Republic,SYR,1968,2992,2545,1.18,0.42,official,official
+Syrian Arab Republic,SYR,1969,2421,2549,0.95,0.43,official,official
+Syrian Arab Republic,SYR,1970,4727,2144,2.20,0.70,official,official
+Syrian Arab Republic,SYR,1971,4336,2245,1.93,0.75,official,official
+Syrian Arab Republic,SYR,1972,7793,3341,2.33,1.11,official,official
+Syrian Arab Republic,SYR,1973,8108,3677,2.21,1.30,official,official
+Syrian Arab Republic,SYR,1974,6433,4203,1.53,0.75,official,official
+Syrian Arab Republic,SYR,1975,7190,4852,1.48,0.96,official,official
+Syrian Arab Republic,SYR,1976,7326,6789,1.08,0.79,official,official
+Syrian Arab Republic,SYR,1977,15532,7486,2.07,1.91,official,official
+Syrian Arab Republic,SYR,1978,11753,7523,1.56,1.30,official,official
+Syrian Arab Republic,SYR,1979,11029,12725,0.87,1.32,official,official
+Syrian Arab Republic,SYR,1980,10691,19311,0.55,1.16,official,official
+Syrian Arab Republic,SYR,1981,8223,20911,0.39,0.67,official,official
+Syrian Arab Republic,SYR,1982,8771,19376,0.45,0.84,official,official
+Syrian Arab Republic,SYR,1983,27200,19400,1.40,3.21,official,official
+Syrian Arab Republic,SYR,1984,29100,19600,1.48,2.50,official,official
+Syrian Arab Republic,SYR,1985,33829,13200,2.56,2.95,official,estimate
+Syrian Arab Republic,SYR,1986,53200,14000,3.80,5.45,official,estimate
+Syrian Arab Republic,SYR,1987,15101,14800,1.02,1.21,official,estimate
+Syrian Arab Republic,SYR,1988,22800,16800,1.36,2.00,official,estimate
+Syrian Arab Republic,SYR,1989,37300,15800,2.36,2.93,official,estimate
+Syrian Arab Republic,SYR,1990,12500,16000,0.78,0.95,official,estimate
+Syrian Arab Republic,SYR,1991,31500,26457,1.19,2.45,official,official
+Syrian Arab Republic,SYR,1992,30800,27321,1.13,2.34,official,official
+Syrian Arab Republic,SYR,1993,27600,19984,1.38,2.16,official,official
+Syrian Arab Republic,SYR,1994,27885,14800,1.88,2.01,official,estimate
+Syrian Arab Republic,SYR,1995,33662,25014,1.35,3.21,official,official
+Syrian Arab Republic,SYR,1996,55000,26396,2.08,4.26,official,official
+Syrian Arab Republic,SYR,1997,26341,36137,0.73,1.65,official,official
+Syrian Arab Republic,SYR,1998,67150,38177,1.76,5.12,official,official
+Syrian Arab Republic,SYR,1999,57697,39861,1.45,3.48,official,official
+Syrian Arab Republic,SYR,2000,62288,41560,1.50,4.29,official,official
+Syrian Arab Republic,SYR,2001,49487,41690,1.19,3.19,official,official
+Syrian Arab Republic,SYR,2002,139010,55814,2.49,7.52,official,official
+Syrian Arab Republic,SYR,2003,140300,57332,2.45,7.91,official,official
+Syrian Arab Republic,SYR,2004,123000,57979,2.12,7.64,official,official
+Syrian Arab Republic,SYR,2005,229035,58747,3.90,12.39,official,official
+Syrian Arab Republic,SYR,2006,107117,60076,1.78,5.14,official,official
+Syrian Arab Republic,SYR,2007,76093,64214,1.19,3.32,official,official
+Syrian Arab Republic,SYR,2008,82616,67585,1.22,3.34,official,official
+Syrian Arab Republic,SYR,2009,97002,71105,1.36,4.01,official,official
+Syrian Arab Republic,SYR,2010,73104,71279,1.03,2.84,official,official
+Syrian Arab Republic,SYR,2011,130296,71551,1.82,4.21,official,official
+Syrian Arab Republic,SYR,2012,86271,71291,1.21,2.96,official,official
+Syrian Arab Republic,SYR,2013,83229,71563,1.16,2.81,official,official
+Syrian Arab Republic,SYR,2014,34729,71956,0.48,1.26,official,official
+Syrian Arab Republic,SYR,2015,51686,72029,0.72,1.91,official,official
+Syrian Arab Republic,SYR,2016,55459,72171,0.77,1.93,official,official
+Syrian Arab Republic,SYR,2017,50875,72296,0.70,1.63,official,official
+Syrian Arab Republic,SYR,2018,98446,71480,1.38,2.96,official,official
+Syrian Arab Republic,SYR,2019,80258,71520,1.12,2.24,official,official
+Syrian Arab Republic,SYR,2020,123017,71476,1.72,2.95,official,official
+Syrian Arab Republic,SYR,2021,87768,71509,1.23,2.18,official,official
+Syrian Arab Republic,SYR,2022,31617,70881,0.45,0.87,official,official
+Syrian Arab Republic,SYR,2023,135433,71118,1.90,3.82,official,official
+Syrian Arab Republic,SYR,2024,60830,71258,0.85,1.54,official,official
+Tajikistan,TJK,1992,4500,6000,0.75,0.34,estimate,estimate
+Tajikistan,TJK,1993,4000,5558,0.72,0.31,estimate,imputed
+Tajikistan,TJK,1994,3851,5457,0.71,0.28,imputed,imputed
+Tajikistan,TJK,1995,3777,5405,0.70,0.36,imputed,imputed
+Tajikistan,TJK,1996,3500,5500,0.64,0.27,estimate,estimate
+Tajikistan,TJK,1997,3000,5200,0.58,0.19,estimate,estimate
+Tajikistan,TJK,1998,4000,5500,0.73,0.31,estimate,estimate
+Tajikistan,TJK,1999,3800,5000,0.76,0.23,estimate,estimate
+Tajikistan,TJK,2000,3500,4868,0.72,0.24,estimate,imputed
+Tajikistan,TJK,2001,3800,5349,0.71,0.24,estimate,imputed
+Tajikistan,TJK,2002,3500,4947,0.71,0.19,estimate,imputed
+Tajikistan,TJK,2003,3000,4200,0.71,0.17,estimate,estimate
+Tajikistan,TJK,2004,3080,4300,0.72,0.19,imputed,estimate
+Tajikistan,TJK,2005,3305,4567,0.72,0.18,imputed,imputed
+Tajikistan,TJK,2006,3300,4300,0.77,0.16,estimate,estimate
+Tajikistan,TJK,2007,3200,4400,0.73,0.14,estimate,estimate
+Tajikistan,TJK,2008,3200,4500,0.71,0.13,estimate,estimate
+Tajikistan,TJK,2009,3200,4500,0.71,0.13,estimate,estimate
+Tajikistan,TJK,2010,3200,4700,0.68,0.12,estimate,estimate
+Tajikistan,TJK,2011,3400,4700,0.72,0.11,estimate,estimate
+Tajikistan,TJK,2012,3500,4900,0.71,0.12,estimate,estimate
+Tajikistan,TJK,2013,3400,4500,0.76,0.11,estimate,estimate
+Tajikistan,TJK,2014,3400,4500,0.76,0.12,estimate,estimate
+Tajikistan,TJK,2015,3275,4441,0.74,0.12,imputed,imputed
+Tajikistan,TJK,2016,3211,4390,0.73,0.11,imputed,imputed
+Tajikistan,TJK,2017,3179,4347,0.73,0.10,imputed,imputed
+Tajikistan,TJK,2018,3166,4319,0.73,0.10,imputed,imputed
+Tajikistan,TJK,2019,3154,4292,0.73,0.09,imputed,imputed
+Tajikistan,TJK,2020,3140,4267,0.74,0.08,imputed,imputed
+Tajikistan,TJK,2021,3158,4286,0.74,0.08,imputed,imputed
+Tajikistan,TJK,2022,3179,4314,0.74,0.09,imputed,imputed
+Tajikistan,TJK,2023,3172,4295,0.74,0.09,imputed,imputed
+Tajikistan,TJK,2024,3165,4277,0.74,0.08,imputed,imputed
+Tunisia,TUN,1961,5800,85000,0.07,0.77,official,estimate
+Tunisia,TUN,1962,6700,98000,0.07,1.53,official,estimate
+Tunisia,TUN,1963,5800,85000,0.07,1.00,official,estimate
+Tunisia,TUN,1964,7100,120000,0.06,1.12,official,estimate
+Tunisia,TUN,1965,8000,120000,0.07,1.32,official,estimate
+Tunisia,TUN,1966,9800,140000,0.07,1.62,official,estimate
+Tunisia,TUN,1967,7700,110000,0.07,1.07,official,estimate
+Tunisia,TUN,1968,12300,180000,0.07,1.73,official,estimate
+Tunisia,TUN,1969,6100,100000,0.06,1.08,official,estimate
+Tunisia,TUN,1970,10500,186500,0.06,1.55,official,official
+Tunisia,TUN,1971,13000,188000,0.07,2.24,official,official
+Tunisia,TUN,1972,15000,190000,0.08,2.14,official,official
+Tunisia,TUN,1973,20000,192000,0.10,3.22,official,official
+Tunisia,TUN,1974,22700,194700,0.12,2.65,official,official
+Tunisia,TUN,1975,24200,198822,0.12,3.22,official,official
+Tunisia,TUN,1976,23700,203000,0.12,2.55,official,official
+Tunisia,TUN,1977,26000,204620,0.13,3.20,official,official
+Tunisia,TUN,1978,35000,206000,0.17,3.87,official,official
+Tunisia,TUN,1979,30000,209000,0.14,3.60,official,official
+Tunisia,TUN,1980,37000,155000,0.24,4.02,official,other source
+Tunisia,TUN,1981,35000,170000,0.21,2.84,official,estimate
+Tunisia,TUN,1982,30000,160000,0.19,2.87,official,estimate
+Tunisia,TUN,1983,37000,250000,0.15,4.37,official,estimate
+Tunisia,TUN,1984,42000,300000,0.14,3.60,official,official
+Tunisia,TUN,1985,51000,150000,0.34,4.45,official,estimate
+Tunisia,TUN,1986,42000,150000,0.28,4.30,official,estimate
+Tunisia,TUN,1987,46000,150000,0.31,3.67,official,estimate
+Tunisia,TUN,1988,30000,153000,0.20,2.63,official,estimate
+Tunisia,TUN,1989,35000,153000,0.23,2.75,official,estimate
+Tunisia,TUN,1990,52200,146000,0.36,3.97,official,estimate
+Tunisia,TUN,1991,40000,148000,0.27,3.11,official,estimate
+Tunisia,TUN,1992,45000,163359,0.28,3.41,official,imputed
+Tunisia,TUN,1993,47000,160000,0.29,3.69,official,estimate
+Tunisia,TUN,1994,52000,164000,0.32,3.76,official,estimate
+Tunisia,TUN,1995,35000,168200,0.21,3.34,official,official
+Tunisia,TUN,1996,42000,168000,0.25,3.25,official,estimate
+Tunisia,TUN,1997,51000,168200,0.30,3.20,official,official
+Tunisia,TUN,1998,58700,170000,0.35,4.48,official,estimate
+Tunisia,TUN,1999,58000,190000,0.31,3.50,official,estimate
+Tunisia,TUN,2000,60000,201720,0.30,4.13,official,official
+Tunisia,TUN,2001,32000,202340,0.16,2.06,official,official
+Tunisia,TUN,2002,18000,202340,0.09,0.97,official,other source
+Tunisia,TUN,2003,36000,130000,0.28,2.03,official,estimate
+Tunisia,TUN,2004,44000,145000,0.30,2.73,official,estimate
+Tunisia,TUN,2005,43000,190000,0.23,2.33,official,estimate
+Tunisia,TUN,2006,56000,165000,0.34,2.69,official,estimate
+Tunisia,TUN,2007,58000,180000,0.32,2.53,official,estimate
+Tunisia,TUN,2008,51500,160000,0.32,2.08,official,estimate
+Tunisia,TUN,2009,60000,190000,0.32,2.48,official,estimate
+Tunisia,TUN,2010,52000,162550,0.32,2.02,official,imputed
+Tunisia,TUN,2011,61000,185123,0.33,1.97,official,imputed
+Tunisia,TUN,2012,70000,194740,0.36,2.40,official,official
+Tunisia,TUN,2013,52000,191120,0.27,1.75,official,official
+Tunisia,TUN,2014,67000,194620,0.34,2.43,official,official
+Tunisia,TUN,2015,70500,182970,0.39,2.60,official,official
+Tunisia,TUN,2016,61000,184500,0.33,2.13,official,official
+Tunisia,TUN,2017,67000,208205,0.32,2.15,official,imputed
+Tunisia,TUN,2018,68000,204460,0.33,2.04,official,imputed
+Tunisia,TUN,2019,75000,220789,0.34,2.10,official,imputed
+Tunisia,TUN,2020,62000,180442,0.34,1.49,official,imputed
+Tunisia,TUN,2021,66000,190484,0.35,1.64,official,imputed
+Tunisia,TUN,2022,70000,199905,0.35,1.93,official,imputed
+Tunisia,TUN,2023,70437,199213,0.35,1.99,imputed,imputed
+Tunisia,TUN,2024,70873,198531,0.36,1.79,imputed,imputed
+Turkmenistan,TKM,1992,1000,1400,0.71,0.08,estimate,estimate
+Turkmenistan,TKM,1993,1152,1517,0.76,0.09,imputed,imputed
+Turkmenistan,TKM,1994,1300,1600,0.81,0.09,estimate,estimate
+Turkmenistan,TKM,1995,1500,1800,0.83,0.14,estimate,estimate
+Turkmenistan,TKM,1996,1200,1500,0.80,0.09,estimate,estimate
+Turkmenistan,TKM,1997,1000,1500,0.67,0.06,estimate,estimate
+Turkmenistan,TKM,1998,1300,1500,0.87,0.10,estimate,estimate
+Turkmenistan,TKM,1999,1200,1600,0.75,0.07,estimate,estimate
+Turkmenistan,TKM,2000,1000,1600,0.62,0.07,estimate,estimate
+Turkmenistan,TKM,2001,1100,1600,0.69,0.07,estimate,estimate
+Turkmenistan,TKM,2002,1000,1500,0.67,0.05,estimate,estimate
+Turkmenistan,TKM,2003,800,1300,0.62,0.05,estimate,estimate
+Turkmenistan,TKM,2004,1000,1100,0.91,0.06,estimate,estimate
+Turkmenistan,TKM,2005,1000,1200,0.83,0.05,estimate,estimate
+Turkmenistan,TKM,2006,1000,1600,0.62,0.05,estimate,estimate
+Turkmenistan,TKM,2007,1000,1500,0.67,0.04,estimate,estimate
+Turkmenistan,TKM,2008,1000,1600,0.62,0.04,estimate,estimate
+Turkmenistan,TKM,2009,1000,1600,0.62,0.04,estimate,estimate
+Turkmenistan,TKM,2010,1000,1600,0.62,0.04,estimate,estimate
+Turkmenistan,TKM,2011,1000,1600,0.62,0.03,estimate,estimate
+Turkmenistan,TKM,2012,1200,1650,0.73,0.04,estimate,estimate
+Turkmenistan,TKM,2013,1100,1600,0.69,0.04,estimate,estimate
+Turkmenistan,TKM,2014,1100,1600,0.69,0.04,estimate,estimate
+Turkmenistan,TKM,2015,1047,1556,0.67,0.04,imputed,imputed
+Turkmenistan,TKM,2016,1082,1535,0.71,0.04,estimate,imputed
+Turkmenistan,TKM,2017,1029,1488,0.69,0.03,imputed,imputed
+Turkmenistan,TKM,2018,1006,1491,0.67,0.03,imputed,imputed
+Turkmenistan,TKM,2019,1013,1509,0.67,0.03,imputed,imputed
+Turkmenistan,TKM,2020,1006,1501,0.67,0.02,imputed,imputed
+Turkmenistan,TKM,2021,1010,1497,0.67,0.03,imputed,imputed
+Turkmenistan,TKM,2022,1017,1493,0.68,0.03,imputed,imputed
+Turkmenistan,TKM,2023,1015,1490,0.68,0.03,imputed,imputed
+Turkmenistan,TKM,2024,1013,1486,0.68,0.03,imputed,imputed
+Türkiye,TUR,1961,27400,13060,2.10,3.62,official,other source
+Türkiye,TUR,1962,24400,13345,1.83,5.59,official,other source
+Türkiye,TUR,1963,20330,13570,1.50,3.52,official,other source
+Türkiye,TUR,1964,25000,13625,1.83,3.96,official,other source
+Türkiye,TUR,1965,20300,14000,1.45,3.35,official,other source
+Türkiye,TUR,1966,16000,14500,1.10,2.64,official,other source
+Türkiye,TUR,1967,32000,15315,2.09,4.45,official,other source
+Türkiye,TUR,1968,27000,12850,2.10,3.81,official,other source
+Türkiye,TUR,1969,21000,13500,1.56,3.71,official,other source
+Türkiye,TUR,1970,20000,14140,1.41,2.96,official,other source
+Türkiye,TUR,1971,17000,14695,1.16,2.93,official,other source
+Türkiye,TUR,1972,24000,15000,1.60,3.43,official,other source
+Türkiye,TUR,1973,21500,15125,1.42,3.46,official,other source
+Türkiye,TUR,1974,33000,16500,2.00,3.86,official,other source
+Türkiye,TUR,1975,37200,17000,2.19,4.94,official,other source
+Türkiye,TUR,1976,30300,17500,1.73,3.26,official,other source
+Türkiye,TUR,1977,24000,18000,1.33,2.95,official,other source
+Türkiye,TUR,1978,26000,18000,1.44,2.87,official,other source
+Türkiye,TUR,1979,26500,19250,1.38,3.18,official,other source
+Türkiye,TUR,1980,32000,19250,1.66,3.48,official,other source
+Türkiye,TUR,1981,32000,19125,1.67,2.60,official,other source
+Türkiye,TUR,1982,38000,19000,2.00,3.63,official,other source
+Türkiye,TUR,1983,41000,19500,2.10,4.84,official,other source
+Türkiye,TUR,1984,33000,19500,1.69,2.83,official,other source
+Türkiye,TUR,1985,38000,19750,1.92,3.32,official,other source
+Türkiye,TUR,1986,40000,20200,1.98,4.09,official,other source
+Türkiye,TUR,1987,33000,20270,1.63,2.64,official,other source
+Türkiye,TUR,1988,42000,20170,2.08,3.68,official,other source
+Türkiye,TUR,1989,46000,20200,2.28,3.61,official,other source
+Türkiye,TUR,1990,46000,20200,2.28,3.50,official,other source
+Türkiye,TUR,1991,46000,20095,2.29,3.57,official,other source
+Türkiye,TUR,1992,47000,19900,2.36,3.57,official,other source
+Türkiye,TUR,1993,48000,19825,2.42,3.76,official,other source
+Türkiye,TUR,1994,47000,19530,2.41,3.40,official,other source
+Türkiye,TUR,1995,37000,19325,1.91,3.53,official,other source
+Türkiye,TUR,1996,43000,19125,2.25,3.33,official,other source
+Türkiye,TUR,1997,33000,18875,1.75,2.07,official,other source
+Türkiye,TUR,1998,36000,18400,1.96,2.75,official,other source
+Türkiye,TUR,1999,43000,18100,2.38,2.59,official,other source
+Türkiye,TUR,2000,47000,18000,2.61,3.24,official,other source
+Türkiye,TUR,2001,42000,17875,2.35,2.71,official,other source
+Türkiye,TUR,2002,41000,17500,2.34,2.22,official,other source
+Türkiye,TUR,2003,41000,17375,2.36,2.31,official,official
+Türkiye,TUR,2004,37000,17250,2.14,2.30,official,official
+Türkiye,TUR,2005,45000,17000,2.65,2.43,official,official
+Türkiye,TUR,2006,43285,16180,2.68,2.08,official,official
+Türkiye,TUR,2007,50753,17585,2.89,2.22,official,official
+Türkiye,TUR,2008,52774,17150,3.08,2.13,official,official
+Türkiye,TUR,2009,54844,17040,3.22,2.27,official,official
+Türkiye,TUR,2010,55398,17148,3.23,2.15,official,official
+Türkiye,TUR,2011,69838,20504,3.41,2.26,official,official
+Türkiye,TUR,2012,80261,23395,3.43,2.75,official,official
+Türkiye,TUR,2013,82850,25457,3.25,2.80,official,official
+Türkiye,TUR,2014,73230,27020,2.71,2.66,official,official
+Türkiye,TUR,2015,80000,29671,2.70,2.95,official,official
+Türkiye,TUR,2016,85000,33322,2.55,2.96,official,official
+Türkiye,TUR,2017,90000,35202,2.56,2.89,official,official
+Türkiye,TUR,2018,100000,42191,2.37,3.01,official,official
+Türkiye,TUR,2019,150000,47088,3.19,4.19,official,official
+Türkiye,TUR,2020,159187,52370,3.04,3.82,official,official
+Türkiye,TUR,2021,178000,57732,3.08,4.42,official,official
+Türkiye,TUR,2022,190000,63266,3.00,5.23,official,official
+Türkiye,TUR,2023,170000,68967,2.46,4.80,official,official
+Türkiye,TUR,2024,200000,77237,2.59,5.06,official,official
+USSR,,1961,1700,,,0.22,estimate,
+USSR,,1962,1800,,,0.41,estimate,
+USSR,,1963,2300,,,0.40,estimate,
+USSR,,1964,2500,,,0.40,estimate,
+USSR,,1965,2600,,,0.43,estimate,
+USSR,,1966,2700,,,0.45,estimate,
+USSR,,1967,3300,,,0.46,estimate,
+USSR,,1968,3700,,,0.52,estimate,
+USSR,,1969,3200,,,0.56,estimate,
+USSR,,1970,4600,,,0.68,estimate,
+USSR,,1971,4700,,,0.81,estimate,
+USSR,,1972,4100,,,0.59,estimate,
+USSR,,1973,5300,,,0.85,estimate,
+USSR,,1974,4700,,,0.55,estimate,
+USSR,,1975,5300,,,0.70,estimate,
+USSR,,1976,5800,,,0.62,estimate,
+USSR,,1977,6600,,,0.81,estimate,
+USSR,,1978,6000,,,0.66,estimate,
+USSR,,1979,6000,,,0.72,estimate,
+USSR,,1980,6500,,,0.71,estimate,
+USSR,,1981,8000,,,0.65,estimate,
+USSR,,1982,6500,,,0.62,estimate,
+USSR,,1983,8000,,,0.94,estimate,
+USSR,,1984,10000,,,0.86,estimate,
+USSR,,1985,11000,15600,0.71,0.96,estimate,estimate
+USSR,,1986,13000,18000,0.72,1.33,estimate,estimate
+USSR,,1987,15000,21000,0.71,1.20,estimate,estimate
+USSR,,1988,16000,22000,0.73,1.40,estimate,estimate
+USSR,,1989,17000,24000,0.71,1.33,estimate,estimate
+USSR,,1990,18000,25000,0.72,1.37,estimate,estimate
+USSR,,1991,19000,26000,0.73,1.48,estimate,estimate
+Ukraine,UKR,1992,150,3500,0.04,0.01,estimate,estimate
+Ukraine,UKR,1993,158,3760,0.04,0.01,imputed,imputed
+Ukraine,UKR,1994,163,3825,0.04,0.01,official,imputed
+Ukraine,UKR,1995,156,3000,0.05,0.01,official,estimate
+Ukraine,UKR,1996,234,5000,0.05,0.02,official,other source
+Ukraine,UKR,1997,235,5000,0.05,0.01,official,other source
+Ukraine,UKR,1998,211,4000,0.05,0.02,official,other source
+Ukraine,UKR,1999,50,1000,0.05,0.00,official,other source
+Ukraine,UKR,2000,24,500,0.05,0.00,official,estimate
+Ukraine,UKR,2001,12,330,0.04,0.00,official,official
+Ukraine,UKR,2002,14,285,0.05,0.00,official,official
+Ukraine,UKR,2003,31,327,0.09,0.00,official,official
+Ukraine,UKR,2004,20,270,0.07,0.00,official,official
+Ukraine,UKR,2005,30,250,0.12,0.00,official,official
+Ukraine,UKR,2006,10,200,0.05,0.00,official,official
+Ukraine,UKR,2007,20,100,0.20,0.00,official,official
+Ukraine,UKR,2008,10,100,0.10,0.00,official,official
+Ukraine,UKR,2009,20,100,0.20,0.00,official,official
+Ukraine,UKR,2010,10,90,0.11,0.00,official,official
+Ukraine,UKR,2011,10,100,0.10,0.00,official,official
+Ukraine,UKR,2012,20,80,0.25,0.00,official,official
+Ukraine,UKR,2013,20,100,0.20,0.00,official,official
+Ukraine,UKR,2014,8,5,1.60,0.00,official,official
+Ukraine,UKR,2015,0,0,,0.00,official,official
+Ukraine,UKR,2016,0,0,,0.00,official,official
+Ukraine,UKR,2017,0,0,,0.00,official,official
+Ukraine,UKR,2018,0,0,,0.00,official,official
+Ukraine,UKR,2019,0,0,,0.00,official,official
+Ukraine,UKR,2020,0,0,,0.00,official,official
+Ukraine,UKR,2021,0,0,,0.00,official,official
+Ukraine,UKR,2022,0,0,,0.00,official,official
+Ukraine,UKR,2023,0,0,,0.00,official,official
+Ukraine,UKR,2024,0,0,,0.00,estimate,estimate
+United Arab Emirates,ARE,1961,60,5,12.00,0.01,estimate,estimate
+United Arab Emirates,ARE,1962,70,5,14.00,0.02,estimate,estimate
+United Arab Emirates,ARE,1963,80,6,13.33,0.01,estimate,estimate
+United Arab Emirates,ARE,1964,90,6,15.00,0.01,estimate,estimate
+United Arab Emirates,ARE,1965,100,7,14.29,0.02,estimate,estimate
+United Arab Emirates,ARE,1966,115,8,14.38,0.02,estimate,estimate
+United Arab Emirates,ARE,1967,145,10,14.50,0.02,estimate,estimate
+United Arab Emirates,ARE,1968,150,10,15.00,0.02,estimate,estimate
+United Arab Emirates,ARE,1969,175,12,14.58,0.03,estimate,estimate
+United Arab Emirates,ARE,1970,180,12,15.00,0.03,estimate,estimate
+United Arab Emirates,ARE,1971,210,14,15.00,0.04,estimate,estimate
+United Arab Emirates,ARE,1972,210,14,15.00,0.03,estimate,estimate
+United Arab Emirates,ARE,1973,230,15,15.33,0.04,estimate,estimate
+United Arab Emirates,ARE,1974,230,15,15.33,0.03,estimate,estimate
+United Arab Emirates,ARE,1975,240,16,15.00,0.03,estimate,estimate
+United Arab Emirates,ARE,1976,250,16,15.62,0.03,estimate,estimate
+United Arab Emirates,ARE,1977,287,18,15.94,0.04,official,official
+United Arab Emirates,ARE,1978,288,20,14.40,0.03,official,official
+United Arab Emirates,ARE,1979,297,25,11.88,0.04,official,estimate
+United Arab Emirates,ARE,1980,220,25,8.80,0.02,official,estimate
+United Arab Emirates,ARE,1981,219,23,9.52,0.02,official,estimate
+United Arab Emirates,ARE,1982,326,40,8.15,0.03,official,estimate
+United Arab Emirates,ARE,1983,300,40,7.50,0.04,estimate,estimate
+United Arab Emirates,ARE,1984,230,42,5.48,0.02,estimate,estimate
+United Arab Emirates,ARE,1985,200,43,4.65,0.02,estimate,estimate
+United Arab Emirates,ARE,1986,178,44,4.05,0.02,official,official
+United Arab Emirates,ARE,1987,209,48,4.35,0.02,official,official
+United Arab Emirates,ARE,1988,218,51,4.27,0.02,official,official
+United Arab Emirates,ARE,1989,224,52,4.31,0.02,official,official
+United Arab Emirates,ARE,1990,233,51,4.57,0.02,official,official
+United Arab Emirates,ARE,1991,191,46,4.15,0.01,official,official
+United Arab Emirates,ARE,1992,264,39,6.77,0.02,official,official
+United Arab Emirates,ARE,1993,262,38,6.89,0.02,official,official
+United Arab Emirates,ARE,1994,289,38,7.61,0.02,official,official
+United Arab Emirates,ARE,1995,291,38,7.66,0.03,official,official
+United Arab Emirates,ARE,1996,283,38,7.45,0.02,official,official
+United Arab Emirates,ARE,1997,420,38,11.05,0.03,official,official
+United Arab Emirates,ARE,1998,208,41,5.07,0.02,official,official
+United Arab Emirates,ARE,1999,361,39,9.26,0.02,official,official
+United Arab Emirates,ARE,2000,355,41,8.66,0.02,official,official
+United Arab Emirates,ARE,2001,188,39,4.82,0.01,official,official
+United Arab Emirates,ARE,2002,182,37,4.92,0.01,official,official
+United Arab Emirates,ARE,2003,722,290,2.49,0.04,official,other source
+United Arab Emirates,ARE,2004,650,300,2.17,0.04,estimate,estimate
+United Arab Emirates,ARE,2005,700,350,2.00,0.04,estimate,estimate
+United Arab Emirates,ARE,2006,780,380,2.05,0.04,estimate,estimate
+United Arab Emirates,ARE,2007,850,400,2.12,0.04,estimate,estimate
+United Arab Emirates,ARE,2008,715,400,1.79,0.03,imputed,estimate
+United Arab Emirates,ARE,2009,691,400,1.73,0.03,imputed,estimate
+United Arab Emirates,ARE,2010,753,484,1.56,0.03,imputed,imputed
+United Arab Emirates,ARE,2011,814,552,1.48,0.03,imputed,imputed
+United Arab Emirates,ARE,2012,837,578,1.45,0.03,imputed,imputed
+United Arab Emirates,ARE,2013,865,611,1.42,0.03,imputed,imputed
+United Arab Emirates,ARE,2014,895,767,1.17,0.03,imputed,imputed
+United Arab Emirates,ARE,2015,937,39,24.03,0.03,official,official
+United Arab Emirates,ARE,2016,518,32,16.03,0.02,official,official
+United Arab Emirates,ARE,2017,1173,49,24.04,0.04,official,official
+United Arab Emirates,ARE,2018,700,29,24.05,0.02,official,official
+United Arab Emirates,ARE,2019,1337,56,24.05,0.04,official,official
+United Arab Emirates,ARE,2020,440,56,7.86,0.01,official,official
+United Arab Emirates,ARE,2021,135,18,7.50,0.00,official,official
+United Arab Emirates,ARE,2022,136,19,7.16,0.00,official,official
+United Arab Emirates,ARE,2023,165,19,8.68,0.00,official,official
+United Arab Emirates,ARE,2024,314,37,8.46,0.01,imputed,imputed
+United States of America,USA,1961,60237,36138,1.67,7.96,official,official
+United States of America,USA,1962,43545,37676,1.16,9.98,official,official
+United States of America,USA,1963,54159,39578,1.37,9.38,official,official
+United States of America,USA,1964,68042,41196,1.65,10.77,official,official
+United States of America,USA,1965,66133,47469,1.39,10.93,official,official
+United States of America,USA,1966,77201,47874,1.61,12.73,official,official
+United States of America,USA,1967,69490,50423,1.38,9.66,official,official
+United States of America,USA,1968,67585,54672,1.24,9.53,official,official
+United States of America,USA,1969,110676,60297,1.84,19.53,official,official
+United States of America,USA,1970,112490,68760,1.64,16.62,official,official
+United States of America,USA,1971,121563,76000,1.60,20.94,official,official
+United States of America,USA,1972,113398,80490,1.41,16.20,official,official
+United States of America,USA,1973,121563,86440,1.41,19.56,official,official
+United States of America,USA,1974,171457,93560,1.83,20.04,official,official
+United States of America,USA,1975,145149,100680,1.44,19.29,official,official
+United States of America,USA,1976,211373,104370,2.03,22.73,official,official
+United States of America,USA,1977,225888,111890,2.02,27.81,official,official
+United States of America,USA,1978,129455,124520,1.04,14.31,official,official
+United States of America,USA,1979,275511,131160,2.10,33.04,official,official
+United States of America,USA,1980,239858,132250,1.81,26.08,official,official
+United States of America,USA,1981,303361,132010,2.30,24.64,official,official
+United States of America,USA,1982,257200,137190,1.87,24.60,official,official
+United States of America,USA,1983,180000,145680,1.24,21.26,official,official
+United States of America,USA,1984,439000,154180,2.85,37.65,official,official
+United States of America,USA,1985,352000,165510,2.13,30.73,official,official
+United States of America,USA,1986,189400,168350,1.12,19.39,official,official
+United States of America,USA,1987,500000,168750,2.96,39.94,official,official
+United States of America,USA,1988,446900,169560,2.64,39.16,official,official
+United States of America,USA,1989,371200,166330,2.23,29.15,official,official
+United States of America,USA,1990,499800,166330,3.00,38.00,official,official
+United States of America,USA,1991,371200,163900,2.26,28.84,official,official
+United States of America,USA,1992,412200,162280,2.54,31.27,official,official
+United States of America,USA,1993,363800,167130,2.18,28.53,official,official
+United States of America,USA,1994,530000,175230,3.02,38.29,official,official
+United States of America,USA,1995,276000,169160,1.63,26.35,official,official
+United States of America,USA,1996,385500,173200,2.23,29.84,official,official
+United States of America,USA,1997,549000,181220,3.03,34.47,official,official
+United States of America,USA,1998,393000,188600,2.08,29.98,official,official
+United States of America,USA,1999,631000,196800,3.21,38.08,official,official
+United States of America,USA,2000,533000,202340,2.63,36.70,official,official
+United States of America,USA,2001,609178,214483,2.84,39.24,official,official
+United States of America,USA,2002,800051,220554,3.63,43.25,official,official
+United States of America,USA,2003,786262,222577,3.53,44.36,official,official
+United States of America,USA,2004,785985,230671,3.41,48.81,official,official
+United States of America,USA,2005,703431,234718,3.00,38.05,official,official
+United States of America,USA,2006,846131,234718,3.60,40.59,official,official
+United States of America,USA,2007,1212900,259002,4.68,52.96,official,official
+United States of America,USA,2008,1410000,275189,5.12,56.96,official,official
+United States of America,USA,2009,1162200,291374,3.99,48.10,official,official
+United States of America,USA,2010,1413800,311608,4.54,54.89,official,official
+United States of America,USA,2011,1841587,323749,5.69,59.55,official,official
+United States of America,USA,2012,1655000,331854,4.99,56.73,official,official
+United States of America,USA,2013,1732800,343983,5.04,58.48,official,official
+United States of America,USA,2014,1545500,352077,4.39,56.10,official,official
+United States of America,USA,2015,1436383,372311,3.86,53.02,other source,official
+United States of America,USA,2016,1617816,392550,4.12,56.40,other source,official
+United States of America,USA,2017,1716850,416830,4.12,55.12,official,official
+United States of America,USA,2018,1721380,441110,3.90,51.74,official,official
+United States of America,USA,2019,1913160,477530,4.01,53.50,official,official
+United States of America,USA,2020,2345070,505863,4.64,56.24,official,official
+United States of America,USA,2021,2204370,530144,4.16,54.69,official,official
+United States of America,USA,2022,1869160,546332,3.42,51.41,official,official
+United States of America,USA,2023,1751770,558472,3.14,49.44,official,official
+United States of America,USA,2024,2000340,558472,3.58,50.62,official,official
+Uzbekistan,UZB,1992,7000,3000,2.33,0.53,estimate,estimate
+Uzbekistan,UZB,1993,6000,3500,1.71,0.47,estimate,estimate
+Uzbekistan,UZB,1994,6279,4000,1.57,0.45,imputed,estimate
+Uzbekistan,UZB,1995,7000,4500,1.56,0.67,estimate,estimate
+Uzbekistan,UZB,1996,7954,5000,1.59,0.62,imputed,estimate
+Uzbekistan,UZB,1997,6500,4079,1.59,0.41,estimate,imputed
+Uzbekistan,UZB,1998,7000,5500,1.27,0.53,estimate,estimate
+Uzbekistan,UZB,1999,8000,6000,1.33,0.48,estimate,estimate
+Uzbekistan,UZB,2000,10000,5000,2.00,0.69,estimate,estimate
+Uzbekistan,UZB,2001,12000,5536,2.17,0.77,estimate,imputed
+Uzbekistan,UZB,2002,14000,5500,2.55,0.76,estimate,estimate
+Uzbekistan,UZB,2003,16000,5800,2.76,0.90,estimate,estimate
+Uzbekistan,UZB,2004,19000,6000,3.17,1.18,estimate,estimate
+Uzbekistan,UZB,2005,20000,6787,2.95,1.08,estimate,imputed
+Uzbekistan,UZB,2006,23545,6811,3.46,1.13,official,official
+Uzbekistan,UZB,2007,18500,6000,3.08,0.81,estimate,estimate
+Uzbekistan,UZB,2008,18263,6163,2.96,0.74,imputed,imputed
+Uzbekistan,UZB,2009,18049,6103,2.96,0.75,imputed,imputed
+Uzbekistan,UZB,2010,18000,6300,2.86,0.70,estimate,estimate
+Uzbekistan,UZB,2011,17290,5777,2.99,0.56,official,official
+Uzbekistan,UZB,2012,15400,6400,2.41,0.53,other source,estimate
+Uzbekistan,UZB,2013,20000,7000,2.86,0.67,other source,estimate
+Uzbekistan,UZB,2014,23000,8000,2.88,0.83,other source,estimate
+Uzbekistan,UZB,2015,27000,6700,4.03,1.00,other source,estimate
+Uzbekistan,UZB,2016,18110,4456,4.06,0.63,imputed,imputed
+Uzbekistan,UZB,2017,4271,1302,3.28,0.14,official,official
+Uzbekistan,UZB,2018,19446,2717,7.16,0.58,official,official
+Uzbekistan,UZB,2019,21411,3011,7.11,0.60,official,official
+Uzbekistan,UZB,2020,31202,3205,9.74,0.75,official,official
+Uzbekistan,UZB,2021,27896,2738,10.19,0.69,official,official
+Uzbekistan,UZB,2022,30945,2706,11.44,0.85,official,official
+Uzbekistan,UZB,2023,28262,2867,9.86,0.80,official,official
+Uzbekistan,UZB,2024,29482,5205,5.66,0.75,official,official
+Yemen,YEM,1961,0,0,,0.00,official,official
+Yemen,YEM,1962,0,0,,0.00,official,official
+Yemen,YEM,1963,0,0,,0.00,official,official
+Yemen,YEM,1964,0,0,,0.00,official,official
+Yemen,YEM,1965,0,0,,0.00,official,official
+Yemen,YEM,1966,0,0,,0.00,official,official
+Yemen,YEM,1967,0,0,,0.00,official,official
+Yemen,YEM,1968,0,0,,0.00,official,official
+Yemen,YEM,1969,0,0,,0.00,official,official
+Yemen,YEM,1970,0,0,,0.00,official,official
+Yemen,YEM,1971,0,0,,0.00,official,official
+Yemen,YEM,1972,0,0,,0.00,official,official
+Yemen,YEM,1973,0,0,,0.00,official,official
+Yemen,YEM,1974,0,0,,0.00,official,official
+Yemen,YEM,1975,0,0,,0.00,official,official
+Yemen,YEM,1976,0,0,,0.00,official,official
+Yemen,YEM,1977,0,0,,0.00,official,official
+Yemen,YEM,1978,0,0,,0.00,official,official
+Yemen,YEM,1979,0,0,,0.00,official,official
+Yemen,YEM,1980,0,0,,0.00,official,official
+Yemen,YEM,1981,53,120,0.44,0.00,official,official
+Yemen,YEM,1982,55,125,0.44,0.01,official,official
+Yemen,YEM,1983,55,125,0.44,0.01,official,official
+Yemen,YEM,1984,58,125,0.46,0.00,official,official
+Yemen,YEM,1985,60,129,0.47,0.01,official,official
+Yemen,YEM,1986,68,133,0.51,0.01,official,official
+Yemen,YEM,1987,79,137,0.58,0.01,official,official
+Yemen,YEM,1988,76,135,0.56,0.01,official,official
+Yemen,YEM,1989,80,135,0.59,0.01,official,official
+Yemen,YEM,1990,120,176,0.68,0.01,official,official
+Yemen,YEM,1991,120,176,0.68,0.01,official,official
+Yemen,YEM,1992,120,176,0.68,0.01,official,official
+Yemen,YEM,1993,120,176,0.68,0.01,official,official
+Yemen,YEM,1994,123,176,0.70,0.01,official,official
+Yemen,YEM,1995,125,182,0.69,0.01,estimate,imputed
+Yemen,YEM,1996,126,184,0.69,0.01,imputed,imputed
+Yemen,YEM,1997,128,186,0.69,0.01,imputed,imputed
+Yemen,YEM,1998,130,180,0.72,0.01,estimate,estimate
+Yemen,YEM,1999,131,191,0.68,0.01,imputed,imputed
+Yemen,YEM,2000,131,194,0.68,0.01,imputed,imputed
+Yemen,YEM,2001,132,199,0.67,0.01,imputed,imputed
+Yemen,YEM,2002,133,202,0.66,0.01,imputed,imputed
+Yemen,YEM,2003,131,202,0.65,0.01,imputed,imputed
+Yemen,YEM,2004,133,207,0.64,0.01,imputed,imputed
+Yemen,YEM,2005,130,204,0.64,0.01,estimate,imputed
+Yemen,YEM,2006,130,205,0.63,0.01,estimate,imputed
+Yemen,YEM,2007,150,250,0.60,0.01,estimate,estimate
+Yemen,YEM,2008,150,250,0.60,0.01,estimate,estimate
+Yemen,YEM,2009,9986,5285,1.89,0.41,official,official
+Yemen,YEM,2010,10078,5386,1.87,0.39,official,official
+Yemen,YEM,2011,10177,5432,1.87,0.33,official,official
+Yemen,YEM,2012,10289,5566,1.85,0.35,official,official
+Yemen,YEM,2013,10457,5677,1.84,0.35,official,official
+Yemen,YEM,2014,10590,5742,1.84,0.38,official,official
+Yemen,YEM,2015,11014,5857,1.88,0.41,official,official
+Yemen,YEM,2016,10591,5864,1.81,0.37,official,official
+Yemen,YEM,2017,10484,5869,1.79,0.34,official,official
+Yemen,YEM,2018,10483,5986,1.75,0.32,official,official
+Yemen,YEM,2019,11340,6474,1.75,0.32,official,official
+Yemen,YEM,2020,12466,7119,1.75,0.30,other source,other source
+Yemen,YEM,2021,13214,10263,1.29,0.33,other source,other source
+Yemen,YEM,2022,13603,7481,1.82,0.37,other source,other source
+Yemen,YEM,2023,14233,7544,1.89,0.40,other source,other source
+Yemen,YEM,2024,14233,7263,1.96,0.36,imputed,imputed
+Yugoslav SFR,,1961,1200,,,0.16,official,
+Yugoslav SFR,,1962,1200,,,0.27,official,
+Yugoslav SFR,,1963,6900,,,1.19,official,
+Yugoslav SFR,,1964,5000,,,0.79,official,
+Yugoslav SFR,,1965,5200,,,0.86,official,
+Yugoslav SFR,,1966,3900,,,0.64,official,
+Yugoslav SFR,,1967,3950,,,0.55,official,
+Yugoslav SFR,,1968,6300,,,0.89,official,
+Yugoslav SFR,,1969,3452,,,0.61,official,
+Yugoslav SFR,,1970,3908,,,0.58,official,
+Yugoslav SFR,,1971,1200,,,0.21,official,
+Yugoslav SFR,,1972,3103,,,0.44,official,
+Yugoslav SFR,,1973,1134,,,0.18,official,
+Yugoslav SFR,,1974,3315,,,0.39,official,
+Yugoslav SFR,,1975,1051,,,0.14,official,
+Yugoslav SFR,,1976,1918,,,0.21,official,
+Yugoslav SFR,,1977,2150,,,0.26,official,
+Yugoslav SFR,,1978,2057,,,0.23,official,
+Yugoslav SFR,,1979,1800,,,0.22,official,
+Yugoslav SFR,,1980,3000,,,0.33,estimate,
+Yugoslav SFR,,1981,5548,,,0.45,official,
+Yugoslav SFR,,1982,4080,,,0.39,official,
+Yugoslav SFR,,1983,4786,,,0.57,official,
+Yugoslav SFR,,1984,4506,,,0.39,official,
+Yugoslav SFR,,1985,2822,1900,1.49,0.25,official,estimate
+Yugoslav SFR,,1986,3737,2500,1.49,0.38,official,estimate
+Yugoslav SFR,,1987,3591,2500,1.44,0.29,official,estimate
+Yugoslav SFR,,1988,2455,1700,1.44,0.22,official,estimate
+Yugoslav SFR,,1989,4833,3200,1.51,0.38,official,estimate
+Yugoslav SFR,,1990,4219,2800,1.51,0.32,official,estimate
+Yugoslav SFR,,1991,4495,3000,1.50,0.35,other source,estimate
